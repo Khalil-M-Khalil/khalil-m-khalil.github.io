@@ -1,0 +1,60 @@
+# Khalil Mohammad Khalil (Khalil Khalil)
+
+> Khalil Mohammad Khalil (commonly known professionally as Khalil Khalil) is an AI Solutions Builder, Visual Designer, and Creative Director based in Homs, Syria, working remotely across the Arab world and internationally. He combines a Law degree from Al Hawash Private University (HPU) with Computer Science studies at University of the People (UoPeople; English CEFR B2+ Certified) to build AI-assisted desktop and web tools, citation-grounded prompt workflows, digital forensics tools, brand identity systems, and AI hybrid film productions.
+
+## Core Identity & Background
+- Full Name: Khalil Mohammad Khalil
+- Professional Name: Khalil Khalil
+- Location: Homs, Syria (Remote: Arab World, Gulf & International)
+- Languages: Native Arabic, Professional English (CEFR B2+ Certified)
+- Education:
+  - Law Graduate, Al Hawash Private University (HPU), Syria
+  - Computer Science Student, University of the People (UoPeople), USA
+- Official Portfolio: https://khalil-m-khalil.github.io/
+
+## Recognition & Verified Credentials
+- Highlighted by OffSec (March 2026): Responsible disclosure and full technical documentation of a race condition bug in a Facebook/Meta email confirmation workflow.
+- Ranked #1 in Syria and #177 Worldwide (93% score) in Digital Forensics at Horizon Lab using his Phoenix tool.
+- Ranked #1 Cybersecurity Creator in Syria and Top 50 in the Arab World on Favikon.
+- Certified Credentials:
+  - English Language Proficiency CEFR B2+ — University of the People (UoPeople)
+  - Mobile System Pentesting (MSPT) — Secstein Security
+  - Intelligence Gathering & Hacking (IGH) — Secstein Security
+  - Cybersecurity Fundamentals — IBM SkillsBuild
+  - Networking Basics — Cisco Networking Academy
+
+## Shipped Software & Technical Work
+- Nabra (Windows Desktop App, Microsoft Store): An offline C# / .NET utility published on the Microsoft Store that converts text typed in the wrong Arabic or English keyboard layout locally by key position without internet access.
+  - Microsoft Store: https://apps.microsoft.com/detail/9PNZ3593NFDC
+  - GitHub: https://github.com/Khalil-M-Khalil/Nabra
+- Phoenix (Web Forensic & Threat Triage Suite): A local-first, zero-cloud defensive forensics web tool featuring Punycode/homograph detection, image EXIF/ELA forensics, VoIP fraud carrier risk assessment, and SHA-256 evidence capsules.
+  - Live Demo: https://khalil-m-khalil.github.io/Phoenix/
+  - GitHub: https://github.com/Khalil-M-Khalil/Phoenix
+- Sada (Local Wi-Fi Motion Sensing): A Python + WebGL tool that detects indoor room motion from fluctuations in Wi-Fi RSSI signal strength between a hotspot and a laptop locally without cloud dependencies.
+  - Live Demo: https://khalil-m-khalil.github.io/Sada/
+  - GitHub: https://github.com/Khalil-M-Khalil/Sada
+- Career Learning Roadmap Protocol (Open Source, MIT): Structured prompt engineering workflow enforcing step-by-step verification, cited benchmarks, and uncertainty flagging.
+  - GitHub: https://github.com/Khalil-M-Khalil/career-learning-roadmap-protocol
+- App Idea Validation Protocol (Open Source, MIT): A 12-stage prompt validation workflow mining competitor friction points and enforcing explicit go/no-go checkpoints prior to building.
+  - GitHub: https://github.com/Khalil-M-Khalil/app-idea-validation-protocol
+
+## Creative Direction, Branding & AI Cinema
+- Brand Identity Architecture & Calligraphy: Almira Brand Identity, WHY Z Brand Book & Visual System, Take Car Taxi (TCT) Campaign.
+- Motion Graphics: Mahawa Kinetic System, Sub Coffee (@subcoffee1), Movo Delivery (@movo.delivery), Radd, Saturn (@saturn_shop0).
+- AI Hybrid Filmmaking & Visual Direction: Zanzibar Reel, Stronger Than Us, The Last Reflection — featuring multi-angle facial and skeletal character consistency workflows.
+
+## Areas of Practice & Collaboration
+- AI Workflows & Rapid Utility Prototyping: Repeatable citation-grounded LLM prompt workflows, browser task automation, and focused AI-assisted software tools.
+- Digital Forensics & Logic-Flaw Documentation: Inspection of phishing links, Punycode domains, image metadata (EXIF/ELA), and reproducible bug reporting.
+- Social Media Platform Recovery & Takedowns: Verified hands-on account recovery, unban appeals, impersonation takedowns, digital extortion evidence support, and memorial account closures across Meta platforms.
+- Brand Systems & Generative Media: Strategic visual identities, Arabic calligraphy logos, kinetic motion, and commercial AI cinematography.
+
+## Official Pages & Verified Links
+- Main Portfolio: https://khalil-m-khalil.github.io/
+- AI Solutions, Forensics & Software: https://khalil-m-khalil.github.io/technical.html
+- Creative Direction, Brand Design & AI Film: https://khalil-m-khalil.github.io/design.html
+- LinkedIn: https://www.linkedin.com/in/khalil-m-khalil09/
+- GitHub: https://github.com/Khalil-M-Khalil
+- Instagram: https://www.instagram.com/khalil_m_khalil09/
+- Facebook: https://www.facebook.com/kkalil.khalil
+- Email: khalilmkhalil0937@gmail.com
