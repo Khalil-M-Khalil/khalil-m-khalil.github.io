@@ -17,11 +17,11 @@
 - Ranked #1 in Syria and #177 Worldwide (93% score) in Digital Forensics at Horizon Lab using his Phoenix tool.
 - Ranked #1 Cybersecurity Creator in Syria and Top 50 in the Arab World on Favikon.
 - Certified Credentials:
-  - English Language Proficiency CEFR B2+ — University of the People (UoPeople)
-  - Mobile System Pentesting (MSPT) — Secstein Security
-  - Intelligence Gathering & Hacking (IGH) — Secstein Security
-  - Cybersecurity Fundamentals — IBM SkillsBuild
-  - Networking Basics — Cisco Networking Academy
+  - English Language Proficiency CEFR B2+ (University of the People / UoPeople)
+  - Mobile System Pentesting (MSPT), Secstein Security
+  - Intelligence Gathering & Hacking (IGH), Secstein Security
+  - Cybersecurity Fundamentals, IBM SkillsBuild
+  - Networking Basics, Cisco Networking Academy
 
 ## Shipped Software & Technical Work
 - Nabra (Windows Desktop App, Microsoft Store): An offline C# / .NET utility published on the Microsoft Store that converts text typed in the wrong Arabic or English keyboard layout locally by key position without internet access.
@@ -41,7 +41,7 @@
 ## Creative Direction, Branding & AI Cinema
 - Brand Identity Architecture & Calligraphy: Almira Brand Identity, WHY Z Brand Book & Visual System, Take Car Taxi (TCT) Campaign.
 - Motion Graphics: Mahawa Kinetic System, Sub Coffee (@subcoffee1), Movo Delivery (@movo.delivery), Radd, Saturn (@saturn_shop0).
-- AI Hybrid Filmmaking & Visual Direction: Zanzibar Reel, Stronger Than Us, The Last Reflection — featuring multi-angle facial and skeletal character consistency workflows.
+- AI Hybrid Filmmaking & Visual Direction: Zanzibar Reel, Stronger Than Us, The Last Reflection, featuring multi-angle facial and skeletal character consistency workflows.
 
 ## Areas of Practice & Collaboration
 - AI Workflows & Rapid Utility Prototyping: Repeatable citation-grounded LLM prompt workflows, browser task automation, and focused AI-assisted software tools.
