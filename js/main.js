@@ -337,7 +337,7 @@ if (triageModal) {
   });
 
   const getTriageData = () => {
-    const category = document.getElementById('triageCategory')?.value || 'General Security Consultation';
+    const category = document.getElementById('triageCategory')?.value || 'General Inquiry';
     const message = document.getElementById('triageMessage')?.value.trim();
     const name = document.getElementById('triageName')?.value.trim() || 'Anonymous';
     const urgency = document.getElementById('triageUrgency')?.value || 'Standard';
@@ -356,7 +356,7 @@ if (triageModal) {
         }
         return;
       }
-      const fullText = `*Security Assessment Request*\n` +
+      const fullText = `*Case Triage / Solutions Request*\n` +
         `• *Name/Handle:* ${data.name}\n` +
         `• *Urgency:* ${data.urgency}\n` +
         `• *Category:* ${data.category}\n\n` +
@@ -380,8 +380,8 @@ if (triageModal) {
         }
         return;
       }
-      const subject = `Security Assessment: ${data.category}`;
-      const body = `Security Assessment Request\n` +
+      const subject = `Case Triage: ${data.category}`;
+      const body = `Case Triage / Solutions Request\n` +
         `Name/Handle: ${data.name}\n` +
         `Urgency: ${data.urgency}\n` +
         `Category: ${data.category}\n\n` +
