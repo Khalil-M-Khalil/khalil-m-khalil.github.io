@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لونا — بروتوكولات عناية بإشراف صيدلانية متخصصة</title>
+  <meta name="description" content="تقييم مجاني، بروتوكول علمي مدروس لحالتكِ، وجلسات صوتية مباشرة مع الصيدلانية لونا — تجربة عناية شخصية تليق بكِ.">
+  <meta name="theme-color" content="#d14768">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas class="ambient-canvas" id="ambientCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Floating Pill Navigation -->
+  <header class="nav" id="topNav">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="لونا الرئيسية">
+        <span class="brand-mark">ل</span>
+        <span class="brand-copy">
+          <strong>لونا</strong>
+          <small>علاجات · كورسات طبية</small>
+        </span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="فتح القائمة" aria-controls="navLinks" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="القائمة الرئيسية">
+        <a href="#hero" class="active">الرئيسية</a>
+        <a href="#about">عن لونا</a>
+        <a href="#body-map">البروتوكولات</a>
+        <a href="#principles">المبادئ والحقائق</a>
+        <a href="#journey">خطوات الرحلة</a>
+        <a href="#courses">الكورسات</a>
+        <a href="#faq">الأسئلة</a>
+        <a href="#contact">تواصل</a>
+        <a href="#booking" class="nav-cta">احجز استشارة ←</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: Architectural Editorial Hero Showcase (Concept 1 adapted to Luna Rose-Gold-Plum Palette) -->
+    <section class="hero-wrapper" id="hero">
+      <div class="container">
+        <div class="hero-showcase">
+          <div class="hero-studio-glow glow-a" aria-hidden="true"></div>
+          <div class="hero-studio-glow glow-b" aria-hidden="true"></div>
+
+          <div class="hero-stage-grid">
+            <!-- Headline + Bento Metrics + Dual CTAs -->
+            <div class="hero-editorial">
+              <div class="availability-pill reveal">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span>متاحة لاستقبال طلبات جديدة</span>
+                <span class="pill-sep">·</span>
+                <span class="pill-gold">صيدلانية معتمدة</span>
+              </div>
+
+              <h1 class="reveal">
+                <span>بروتوكول علمي</span>
+                <span>من دون أدوية</span>
+                <span class="headline-script">لعلاج حقيقي ومن الجذور</span>
+              </h1>
+
+              <p class="hero-lead reveal">
+                الصيدلانية لونا — أقدّم بروتوكولات وكورسات صحية تجمع بين العلم، أسلوب الحياة، والفهم الحقيقي للجسم مع جلسات صوتية مباشرة وتقييم مجاني لحالتكِ.
+              </p>
+
+              <div class="hero-cta-row reveal">
+                <a href="#body-map" class="btn btn-rose-glow">
+                  <span>اكتشفي بروتوكولكِ المناسب</span>
+                  <span class="btn-arrow-circle" aria-hidden="true">←</span>
+                </a>
+                <a href="#about" class="btn btn-glass-light">
+                  <span>تعرفي على لونا</span>
+                  <span class="btn-arrow-circle dark" aria-hidden="true">↙</span>
+                </a>
+              </div>
+
+              <!-- Reference-1 Inspired Bottom Bento Stat Cards -->
+              <div class="hero-bento-stats reveal">
+                <div class="bento-stat-card solid-cream">
+                  <strong class="counter" dir="ltr" data-target="1000" data-suffix="+">1000+</strong>
+                  <span>سيدة استعادت ثقتها</span>
+                </div>
+                <div class="bento-stat-card frosted">
+                  <strong class="counter" dir="ltr" data-target="5" data-suffix="+">5+</strong>
+                  <span>سنوات خبرة صيدلانية</span>
+                </div>
+                <div class="bento-stat-card frosted">
+                  <strong dir="ltr">100%</strong>
+                  <span>متابعة شخصية مباشرة</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Center/Side Interactive Portrait + Floating Direct Consultation Glass Card -->
+            <div class="hero-visual-col reveal">
+              <div class="hero-portrait-frame" data-tilt>
+                <img id="stageMainImg" src="images/hero-portrait.jpg" alt="الصيدلانية لونا">
+                <div class="portrait-vignette" aria-hidden="true"></div>
+
+                <!-- Floating Direct Glass Contact Card (Concept 1 right widget) -->
+                <div class="floating-contact-glass">
+                  <div class="fcg-status">
+                    <span class="pulse-dot"></span>
+                    <span>استشارة شخصية</span>
+                  </div>
+                  <div class="fcg-media">
+                    <img src="images/pharmacist-portrait-alt.jpg" alt="لونا">
+                    <div class="fcg-lens-pill" id="stageOverlayTitle">صيدلانية معتمدة</div>
+                  </div>
+                  <div class="fcg-info">
+                    <small id="stageOverlaySub"><span dir="ltr">+5</span> سنوات في البروتوكولات العلاجية</small>
+                    <div class="fcg-links" dir="ltr">
+                      <span>louna.n.zaher@gmail.com</span>
+                      <span>+963 997 780 747</span>
+                    </div>
+                  </div>
+                  <a href="#booking" class="fcg-btn">
+                    <span>احجزي استشارتكِ</span>
+                    <span>←</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- 3-Lens Stage Switcher Pills -->
+              <div class="stage-switcher" role="tablist" aria-label="عرض محطات لونا">
+                <button type="button" class="stage-thumb active" role="tab" aria-selected="true"
+                  data-img="images/hero-portrait.jpg"
+                  data-title="صيدلانية معتمدة"
+                  data-sub="+5 سنوات خبرة في البروتوكولات العلاجية">
+                  <img src="images/hero-portrait.jpg" alt="لونا">
+                  <span>الصيدلانية لونا</span>
+                </button>
+                <button type="button" class="stage-thumb" role="tab" aria-selected="false"
+                  data-img="images/pharmacist-working.png"
+                  data-title="تحليل علمي دقيق"
+                  data-sub="دراسة حقيقية لكل حالة قبل بدء أي بروتوكول">
+                  <img src="images/pharmacist-working.png" alt="لونا في عملها">
+                  <span>الدراسة العلمية</span>
+                </button>
+                <button type="button" class="stage-thumb" role="tab" aria-selected="false"
+                  data-img="images/pharmacist-beauty.webp"
+                  data-title="عناية شخصية متكاملة"
+                  data-sub="جلسات صوتية مباشرة ومتابعة مستمرة">
+                  <img src="images/pharmacist-beauty.webp" alt="عناية احترافية">
+                  <span>المتابعة والنتائج</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Specialty Strip inside Bottom of Hero Banner (Concept 1 ticker bar) -->
+          <div class="specialty-ticker-bar">
+            <span class="ticker-label">تخصصات لونا المعتمدة</span>
+            <div class="ticker-items">
+              <span>الكولون العصبي <em>45 يوماً</em></span>
+              <span>التنحيف <em>3 مراحل</em></span>
+              <span>مقاومة الأنسولين</span>
+              <span>كورس صيدلة عملية</span>
+              <span>كورس الصحة من الداخل</span>
+              <span>جلسات صوتية مباشرة</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Bento Editorial About & Story Chapters (Concept 1 Bento Layout in Warm Cream) -->
+    <section class="section about-bento-section" id="about">
+      <div class="container">
+        <div class="about-header-row reveal">
+          <div>
+            <span class="eyebrow">عن الصيدلانية لونا</span>
+            <h2>نبني توازناً صحياً <span class="rose-gradient">يدوم من الجذور</span></h2>
+          </div>
+          <p class="about-header-note">
+            محتوى مبني على العلم والخبرة بطريقة واضحة، بسيطة، وقابلة للتطبيق — بعيداً عن التعقيد أو التخويف.
+          </p>
+        </div>
+
+        <div class="bento-about-grid reveal">
+          <!-- Tall Consultation Photo Card -->
+          <div class="bento-photo-card" data-tilt>
+            <img src="images/about-consultation.jpg" alt="استشارة مع الصيدلانية لونا">
+            <div class="bento-photo-badge">
+              <strong dir="ltr">5+</strong>
+              <span>سنوات في البروتوكولات العلاجية</span>
+            </div>
+          </div>
+
+          <!-- Right Story & Split Bento Proof Cards -->
+          <div class="bento-story-stack">
+            <div class="bento-story-panel">
+              <div class="story-tabs" role="tablist" aria-label="محطات قصة لونا">
+                <button type="button" class="story-tab active" role="tab" aria-selected="true" data-story="0">من أنا ورسالتي</button>
+                <button type="button" class="story-tab" role="tab" aria-selected="false" data-story="1">قصتي مع المجال الصحي</button>
+                <button type="button" class="story-tab" role="tab" aria-selected="false" data-story="2">فلسفة القولون والجسم</button>
+              </div>
+              <p class="story-copy" id="storyText">
+                أنا لونا — صيدلانية وصانعة محتوى مهتمة بتبسيط المعلومات الطبية والصحية بطريقة واقعية، سهلة، وقريبة من الناس. بدأت رحلتي من شغفي بفهم الجسم والصحة بشكل أعمق، ومن رغبتي بمشاركة معلومات عملية تساعد الناس بحياتهم اليومية بعيداً عن التعقيد أو التخويف أو حتى البيع. من خلال البروتوكولات والكورسات التي أقدّمها، هدفي هو تقديم محتوى مبني على العلم والخبرة بطريقة واضحة، بسيطة، وقابلة للتطبيق، سواء كنت طالب صيدلة، أو شخصاً يبحث عن أسلوب حياة صحي.
+              </p>
+              <div class="story-meta-row">
+                <ul class="about-bullets-compact">
+                  <li>✓ تحليل علمي دقيق لحالتكِ</li>
+                  <li>✓ جلسات صوتية مباشرة</li>
+                  <li>✓ تعديل البروتوكول حسب نتائجكِ</li>
+                </ul>
+                <a href="#booking" class="btn btn-outline btn-sm">احجزي استشارتك ←</a>
+              </div>
+            </div>
+
+            <!-- Two Split Bento Proof Cards (Concept 1 center-right cards in Luna palette) -->
+            <div class="bento-split-cards">
+              <div class="bento-proof-card cream-card">
+                <div class="bpc-top">
+                  <strong class="counter" dir="ltr" data-target="1000" data-suffix="+">1000+</strong>
+                  <span class="bpc-tag">حالات موثقة</span>
+                </div>
+                <p>سيدة استعادت ثقتها وصحتها عبر بروتوكولات متابعة شخصية من دون أدوية.</p>
+                <div class="bpc-foot">
+                  <span>متابعة دورية مباشرة</span>
+                  <a href="#booking" class="bpc-cta">ابدئي الآن ←</a>
+                </div>
+              </div>
+
+              <div class="bento-proof-card rose-gold-card">
+                <div class="bpc-top">
+                  <strong>45 يوماً</strong>
+                  <span class="bpc-tag">خطة الكولون</span>
+                </div>
+                <p>تقييم مجاني شامل وبروتوكولات مدروسة للكولون العصبي، التنحيف، ومقاومة الأنسولين.</p>
+                <div class="bpc-foot">
+                  <span dir="ltr">50$ / البروتوكول</span>
+                  <a href="#body-map" class="bpc-cta-light">استكشفي ↙</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Signature Interactive Orbital Body-Signals Map (Preserved & Polished) -->
+    <section class="section body-map-section" id="body-map">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow">فلسفة العلاج من الجذور</span>
+          <h2>الجسم يتحدث معنا باستمرار — <span class="rose-gradient">اختاري ما يعبر عن حالتكِ</span></h2>
+          <p class="section-desc">
+            لكل شخص لغة جسدية وإشارات خاصة تستحق الفهم والإنصات. اضغطي على أي إشارة في الخريطة التفاعلية لاكتشاف البروتوكول أو الكورس المصمم لها.
+          </p>
+        </div>
+
+        <div class="body-map-grid reveal" id="protocols">
+          <div class="orbital-diagram">
+            <svg class="orbital-lines" viewBox="0 0 500 500" aria-hidden="true">
+              <defs>
+                <linearGradient id="roseGoldLine" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#d14768"/>
+                  <stop offset="100%" stop-color="#dd9c3c"/>
+                </linearGradient>
+              </defs>
+              <circle cx="250" cy="250" r="175" fill="none" stroke="rgba(209,71,104,0.16)" stroke-width="1.5" stroke-dasharray="6 6"/>
+              <circle cx="250" cy="250" r="110" fill="none" stroke="rgba(221,156,60,0.2)" stroke-width="1"/>
+              <path id="connectorLine" d="M250 250 Q 250 150 250 75" fill="none" stroke="url(#roseGoldLine)" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+
+            <div class="orbital-core">
+              <img src="images/pharmacist-portrait-alt.jpg" alt="لونا">
+              <div class="core-caption">
+                <span>توازن صحي مستدام</span>
+              </div>
+            </div>
+
+            <button type="button" class="orbit-node node-top active" data-signal="ibs" data-path="M250 250 Q 250 150 250 75">
+              <span class="node-icon">🌿</span>
+              <strong>القولون والجهاز الهضمي</strong>
+              <small>45 يوماً · 50$</small>
+            </button>
+
+            <button type="button" class="orbit-node node-right" data-signal="slimming" data-path="M250 250 Q 345 250 425 250">
+              <span class="node-icon">⚖️</span>
+              <strong>التنحيف والوزن الصحي</strong>
+              <small>3 مراحل · 50$</small>
+            </button>
+
+            <button type="button" class="orbit-node node-bottom" data-signal="insulin" data-path="M250 250 Q 250 345 250 425">
+              <span class="node-icon">🧬</span>
+              <strong>مقاومة الأنسولين</strong>
+              <small>متابعة دورية · 50$</small>
+            </button>
+
+            <button type="button" class="orbit-node node-left" data-signal="inner" data-path="M250 250 Q 155 250 75 250">
+              <span class="node-icon">✨</span>
+              <strong>المعدة، المزاج والجلد</strong>
+              <small>كورس الصحة من الداخل</small>
+            </button>
+          </div>
+
+          <div class="signal-inspector" id="signalInspector">
+            <div class="inspector-top">
+              <span class="inspector-badge" id="signalBadge">بروتوكول علاجي · 45 يوماً</span>
+              <span class="inspector-price" id="signalPrice" dir="ltr">50$</span>
+            </div>
+
+            <h3 id="signalTitle">بروتوكول علاج الكولون العصبي</h3>
+            <p class="inspector-desc" id="signalDesc">
+              بروتوكول متخصص لعلاج الكولون العصبي (IBS) بإشراف الصيدلانية لونا. مدة البروتوكول 45 يوماً. يتضمن تقييماً مجانياً شاملاً ومتابعة شخصية لتحسين صحة الجهاز الهضمي.
+            </p>
+
+            <div class="inspector-pillars" id="signalPillars">
+              <div class="pillar-chip">✓ تقييم مجاني شامل</div>
+              <div class="pillar-chip">✓ بروتوكول من دون أدوية</div>
+              <div class="pillar-chip">✓ جلسات صوتية مباشرة</div>
+              <div class="pillar-chip">✓ متابعة شخصية من لونا</div>
+            </div>
+
+            <div class="inspector-quick-switch">
+              <span>أو انتقلي مباشرةً إلى:</span>
+              <div class="quick-pills">
+                <button type="button" class="q-pill active" data-signal-btn="ibs">الكولون العصبي</button>
+                <button type="button" class="q-pill" data-signal-btn="slimming">التنحيف</button>
+                <button type="button" class="q-pill" data-signal-btn="insulin">مقاومة الأنسولين</button>
+                <button type="button" class="q-pill" data-signal-btn="inner">الصحة من الداخل</button>
+              </div>
+            </div>
+
+            <div class="inspector-actions">
+              <button type="button" class="btn btn-primary" id="signalActionBtn">
+                <span>اختاري هذا البروتوكول واحجزي استشارتك</span>
+                <span>←</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Signature Deep Plum-Rose Showcase — Built on Principles (Concept 2) + Interactive Myth vs Fact (Concept 3) -->
+    <section class="section plum-atelier-section" id="principles">
+      <div class="atelier-orb orb-rose" aria-hidden="true"></div>
+      <div class="atelier-orb orb-gold" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="atelier-grid">
+          <!-- LEFT/RIGHT COL 1: Built on Principles (Concept 2 adapted cleanly to Luna) -->
+          <div class="principles-col reveal">
+            <div class="principles-head-wrap">
+              <div>
+                <span class="atelier-pill">مبادئ لونا</span>
+                <h2 class="atelier-h2">
+                  مبنية على
+                  <span class="rose-gold-text">العلم والفهم.</span>
+                </h2>
+                <p class="atelier-sub">
+                  ركائز حقيقية تقود كل استشارة وبروتوكول — من التشخيص الدقيق إلى النتيجة المستدامة.
+                </p>
+              </div>
+
+              <!-- Tilted Frosted Glass Manifesto Card (Concept 2 top-right element) -->
+              <a href="#booking" class="tilted-glass-badge" aria-label="ابدئي رحلتك">
+                <span>علم.</span>
+                <span>أسلوب حياة.</span>
+                <span>استدامة.</span>
+                <span class="tgb-circle">↙</span>
+              </a>
+            </div>
+
+            <div class="principles-rows">
+              <article class="principle-glass-row active" data-principle="0">
+                <div class="pgr-icon">🔬</div>
+                <div class="pgr-body">
+                  <h3>تحليل علمي دقيق لحالتك</h3>
+                  <p>دراسة حقيقية للأعراض ونمط الحياة قبل بدء أي بروتوكول.</p>
+                </div>
+                <div class="pgr-divider" aria-hidden="true"></div>
+                <div class="pgr-num" dir="ltr">01</div>
+              </article>
+
+              <article class="principle-glass-row" data-principle="1">
+                <div class="pgr-icon">🌿</div>
+                <div class="pgr-body">
+                  <h3>فهم لغة الجسم بلا تعقيد</h3>
+                  <p>بروتوكولات تطبيقية مخصصة بعيداً عن التخويف أو الحلول العامة.</p>
+                </div>
+                <div class="pgr-divider" aria-hidden="true"></div>
+                <div class="pgr-num" dir="ltr">02</div>
+              </article>
+
+              <article class="principle-glass-row" data-principle="2">
+                <div class="pgr-icon">🎙️</div>
+                <div class="pgr-body">
+                  <h3>متابعة شخصية وجلسات صوتية</h3>
+                  <p>مراجعة كل عدة أيام وتعديل مستمر حسب تطور نتائجك.</p>
+                </div>
+                <div class="pgr-divider" aria-hidden="true"></div>
+                <div class="pgr-num" dir="ltr">03</div>
+              </article>
+            </div>
+          </div>
+
+          <!-- COL 2: Interactive MYTH vs FACT Tilted Cards (Concept 3 in Luna Rose-Gold-Plum) -->
+          <div class="myth-fact-col reveal" id="myth-fact">
+            <div class="floating-capsule cap-1" aria-hidden="true"></div>
+            <div class="floating-capsule cap-2" aria-hidden="true"></div>
+            <div class="floating-capsule cap-3" aria-hidden="true"></div>
+            <div class="floating-dot dot-rose" aria-hidden="true"></div>
+            <div class="floating-dot dot-gold" aria-hidden="true"></div>
+
+            <div class="mf-header">
+              <span class="atelier-pill">تصحيح المفاهيم</span>
+              <h2 class="mf-title">خرافة <span class="mf-vs">ضد</span> حقيقة</h2>
+            </div>
+
+            <div class="mf-cards-stack">
+              <div class="mf-card mf-myth">
+                <div class="mf-badge myth-mark" aria-hidden="true">✕</div>
+                <div class="mf-label">خرافة شائعة:</div>
+                <p id="mythText">علاج الكولون العصبي أو الوزن يعتمد فقط على المسكنات والحلول العامة الجاهزة.</p>
+              </div>
+
+              <div class="mf-card mf-fact">
+                <div class="mf-badge fact-mark" aria-hidden="true">✓</div>
+                <div class="mf-label">الحقيقة العلمية:</div>
+                <p id="factText">لكل جسم إشاراته الخاصة؛ الفهم العميق للجذور وبروتوكول مخصص من دون أدوية هو أساس الشفاء المستدام.</p>
+              </div>
+            </div>
+
+            <div class="mf-footer">
+              <div class="mf-tip">
+                <strong>نصيحة لونا:</strong>
+                <span id="mfTipText">الإنصات المبكر لإشارات جهازكِ الهضمي يوفر عليكِ سنوات من التخبط العلاجي.</span>
+              </div>
+              <div class="mf-controls">
+                <div class="mf-dots" role="tablist" aria-label="تبديل الحقائق العلمية">
+                  <button type="button" class="mf-dot active" data-mf="0" aria-label="الحقيقة الأولى"></button>
+                  <button type="button" class="mf-dot" data-mf="1" aria-label="الحقيقة الثانية"></button>
+                  <button type="button" class="mf-dot" data-mf="2" aria-label="الحقيقة الثالثة"></button>
+                </div>
+                <div class="mf-arrows">
+                  <button type="button" id="mfPrev" aria-label="السابق">→</button>
+                  <button type="button" id="mfNext" aria-label="التالي">←</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Glowing Vertical Milestone Spine — How It Works (Concept 4 adapted to Luna's Real 4 Steps) -->
+    <section class="section timeline-section" id="journey">
+      <div class="container">
+        <div class="timeline-layout">
+          <div class="timeline-intro reveal">
+            <span class="atelier-pill">كيف تعمل البروتوكولات؟</span>
+            <h2 class="atelier-h2">
+              ٤ خطوات واضحة
+              <span class="rose-gold-text">لبدء رحلتكِ</span>
+            </h2>
+            <p class="atelier-sub">
+              من اختيار البروتوكول إلى التقييم المجاني ثم التفعيل والانطلاق بالجلسات الصوتية المباشرة — كل خطوة مصممة بوضوح وشفافية.
+            </p>
+
+            <div class="timeline-active-panel" id="timelinePreviewCard">
+              <div class="tap-top">
+                <span class="tap-step" id="tlStepBadge">الخطوة 01 / 04</span>
+                <span class="tap-fee" dir="ltr">50$ / بعد القبول</span>
+              </div>
+              <h3 id="tlActiveTitle">اختاري بروتوكولكِ المناسب</h3>
+              <p id="tlActiveDesc">تصفحي البروتوكولات واختاري المناسب لحالتكِ من بين الكولون العصبي (45 يوماً)، التنحيف (3 مراحل)، أو مقاومة الأنسولين.</p>
+              <a href="#booking" class="btn btn-rose-glow btn-sm">ابدئي الخطوة الأولى ←</a>
+            </div>
+          </div>
+
+          <!-- Vertical Glowing Spine with Circular Nodes + Chamfered Cards (Concept 4 visual signature) -->
+          <div class="glow-timeline-spine reveal" id="timelineSpine">
+            <div class="spine-rail" aria-hidden="true">
+              <div class="spine-rail-fill" id="spineRailFill"></div>
+            </div>
+
+            <button type="button" class="tl-item active" data-tl="0">
+              <span class="tl-node" dir="ltr">01</span>
+              <span class="tl-chamfer-card">
+                <span class="tl-corner-tl"></span>
+                <span class="tl-card-head">
+                  <span class="tl-hud-icon">📋</span>
+                  <span class="tl-kicker">المرحلة الأولى</span>
+                </span>
+                <strong>اختاري بروتوكولكِ</strong>
+                <small>الكولون العصبي · التنحيف · مقاومة الأنسولين</small>
+                <span class="tl-meter"><i></i></span>
+              </span>
+            </button>
+
+            <button type="button" class="tl-item" data-tl="1">
+              <span class="tl-node" dir="ltr">02</span>
+              <span class="tl-chamfer-card">
+                <span class="tl-corner-tl"></span>
+                <span class="tl-card-head">
+                  <span class="tl-hud-icon">🩺</span>
+                  <span class="tl-kicker">تقييم مجاني شامل</span>
+                </span>
+                <strong>قدّمي طلبكِ للدكتورة لونا</strong>
+                <small>مراجعة حالتكِ والأعراض مجاناً قبل أي التزام</small>
+                <span class="tl-meter"><i></i></span>
+              </span>
+            </button>
+
+            <button type="button" class="tl-item" data-tl="2">
+              <span class="tl-node" dir="ltr">03</span>
+              <span class="tl-chamfer-card">
+                <span class="tl-corner-tl"></span>
+                <span class="tl-card-head">
+                  <span class="tl-hud-icon">💳</span>
+                  <span class="tl-kicker">رسوم الاشتراك <em dir="ltr">50$</em></span>
+                </span>
+                <strong>ادفعي وارفعي الإيصال عبر الهرم</strong>
+                <small>تحويل عبر أقرب مركز هرم أو خارج سوريا وتفعيل الحساب</small>
+                <span class="tl-meter"><i></i></span>
+              </span>
+            </button>
+
+            <button type="button" class="tl-item" data-tl="3">
+              <span class="tl-node" dir="ltr">04</span>
+              <span class="tl-chamfer-card">
+                <span class="tl-corner-tl"></span>
+                <span class="tl-card-head">
+                  <span class="tl-hud-icon">🎧</span>
+                  <span class="tl-kicker">إشراف مباشر</span>
+                </span>
+                <strong>ابدئي جلساتكِ الصوتية</strong>
+                <small>وصول كامل للجلسات ومتابعة شخصية وتعديل مستمر</small>
+                <span class="tl-meter"><i></i></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Courses Showcase (Warm Cream Palette + Concept 1 Service Cards) -->
+    <section class="section courses-section" id="courses">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow">كورساتنا التدريبية</span>
+          <h2>الكورسات <span class="rose-gradient">المتاحة حالياً</span></h2>
+          <p class="section-desc">مجموعة من الكورسات العملية المصممة لتطوير مهاراتك ومواكبة أحدث التطورات.</p>
+        </div>
+
+        <div class="courses-interactive-grid reveal">
+          <article class="course-card-rich active" data-course-card="pharmacy">
+            <div class="course-card-head">
+              <span class="course-pill-live">● متاح الآن</span>
+              <span class="course-num" dir="ltr">01</span>
+            </div>
+            <h3>كورس صيدلة عملية</h3>
+            <p class="course-p1">أول كورس يساعدك بتخطي الفجوة بين دراستك العلمية وواقع مهنة الصيدلة.</p>
+            <p class="course-p2">خبرة سنين جاهزة للتطبيق، ومواكبة لأحدث التطورات العلمية.</p>
+
+            <div class="course-modules">
+              <div class="module-box">
+                <span>🎧</span>
+                <strong>تسجيلات صوتية</strong>
+              </div>
+              <div class="module-box">
+                <span>📄</span>
+                <strong>محاضرات مكتوبة</strong>
+              </div>
+              <div class="module-box">
+                <span>⚗️</span>
+                <strong>تطبيق عملي مباشر</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-outline btn-full course-inquiry-btn" data-course-name="كورس صيدلة عملية">
+              عرض تفاصيل والتسجيل في الكورس ←
+            </button>
+          </article>
+
+          <article class="course-card-rich rose-tint" data-course-card="inner">
+            <div class="course-card-head">
+              <span class="course-pill-live">● متاح الآن</span>
+              <span class="course-num" dir="ltr">02</span>
+            </div>
+            <h3>كورس الصحة من الداخل</h3>
+            <p class="course-p1">كورس مخصص إلك لتفهم جسمك من المعدة والجهاز الهضمي حتى المزاج والطاقة النفسية.</p>
+            <p class="course-p2">يمتد لمدة شهر ويربط بين صحة المعدة والمناعة والمزاج وصحة الجلد.</p>
+
+            <div class="course-modules">
+              <div class="module-box">
+                <span>🛡️</span>
+                <strong>المعدة والمناعة</strong>
+              </div>
+              <div class="module-box">
+                <span>🧠</span>
+                <strong>المعدة والمزاج</strong>
+              </div>
+              <div class="module-box">
+                <span>🌸</span>
+                <strong>المعدة واتصالها بالجلد</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-outline btn-full course-inquiry-btn" data-course-name="كورس الصحة من الداخل">
+              عرض تفاصيل والتسجيل في الكورس ←
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rose-Crimson Signature CTA Banner -->
+    <section class="section cta-banner-section">
+      <div class="container">
+        <div class="rose-banner reveal">
+          <div class="rose-banner-copy">
+            <h2>التغيير الحقيقي يبدأ بخطوة بسيطة، اشترك في الجلسة الاستشارية مع الدكتورة لونا الآن واستعد نشاطك وصحتك بإشراف طبي متخصص</h2>
+            <p>اختاري البروتوكول المناسب لكِ، وابدئي رحلة العناية بإشراف لونا الشخصي.</p>
+          </div>
+          <a href="#booking" class="btn btn-white">تصفح البروتوكولات واحجز الآن ←</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book Consultation + Al-Haram Guide -->
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="booking-grid">
+          <div class="booking-guide reveal">
+            <span class="eyebrow">احجز استشارتك الطبية</span>
+            <h2>مرحباً بكِ لحجز <span class="rose-gradient">موعد الاستشارة الطبية</span></h2>
+            <p class="section-desc">يرجى تزويدنا بالبيانات التالية لعرض حالتكِ على الدكتورة لونا.</p>
+
+            <div class="alharam-card">
+              <div class="alharam-head">
+                <span>تفاصيل الرسوم والدفع</span>
+                <strong dir="ltr">50$</strong>
+              </div>
+              <ol>
+                <li>إرسال استمارة التقييم المجاني لعرض الحالة على الدكتورة لونا.</li>
+                <li>بعد القبول: تحويل رسوم الاشتراك (<strong>50 دولار</strong>) عبر أقرب مركز هرم أو التحويل خارج سوريا.</li>
+                <li>يرجى التأكد من وصول المبلغ كاملاً (<span dir="ltr">50$</span>) دون اقتطاع — رسوم التحويل على عاتق المُرسل.</li>
+                <li>بعد تأكيد الإيصال يُفعَّل وصولكِ للجلسات الصوتية والمتابعة الشخصية.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="booking-form-card reveal">
+            <h3>استمارة التقييم وطلب البروتوكول</h3>
+            <form id="bookingForm" class="clean-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="bookName">الاسم الكامل</label>
+                  <input type="text" id="bookName" placeholder="الاسم الكامل" required>
+                </div>
+                <div class="field">
+                  <label for="bookPhone">رقم الهاتف / الواتساب</label>
+                  <input type="tel" id="bookPhone" dir="ltr" placeholder="+963 ..." required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="bookAge">العمر</label>
+                  <input type="number" id="bookAge" placeholder="26" min="14" max="99">
+                </div>
+                <div class="field">
+                  <label for="bookProtocol">البروتوكول المطلوب</label>
+                  <select id="bookProtocol">
+                    <option value="بروتوكول علاج الكولون العصبي">بروتوكول علاج الكولون العصبي (50$)</option>
+                    <option value="بروتوكول التنحيف">بروتوكول التنحيف (50$)</option>
+                    <option value="بروتوكول مقاومة الأنسولين">بروتوكول مقاومة الأنسولين (50$)</option>
+                    <option value="كورس صيدلة عملية">كورس صيدلة عملية</option>
+                    <option value="كورس الصحة من الداخل">كورس الصحة من الداخل</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="bookNotes">المشكلة الصحية والأعراض ومدتها</label>
+                <textarea id="bookNotes" rows="3" placeholder="اذكري الأعراض، مدتها، وأي أمراض مزمنة أو أدوية حالية..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">إرسال الطلب عبر واتساب ←</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="eyebrow">الأسئلة الشائعة</span>
+          <h2>إجابات سريعة <span class="rose-gradient">عن أكثر ما تسألين عنه</span></h2>
+          <p class="section-desc">وإن لم تجدي ما تبحثين عنه، فنحن هنا للمساعدة.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item active">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>ما هي بروتوكولات لونا؟</span>
+              <span class="faq-icon">−</span>
+            </button>
+            <div class="faq-answer">
+              <p>بروتوكولات عناية مدروسة بإشراف الصيدلانية لونا، تُصمَّم لكِ بعد تقييم مجاني لحالتك، وتشمل خطة واضحة، تعليمات استخدام، ومتابعة شخصية.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>كيف يمكنني التقديم على بروتوكول؟</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>اختاري البروتوكول من قسم البروتوكولات، املأي الاستمارة، وانتظري موافقة لونا. بعد الموافقة، تتلقّين تعليمات الدفع.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>كيف تتم عملية الدفع؟</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>بعد قبول طلبكِ نرسل لكِ تفاصيل الدفع عبر شركة الهرم. تحوّلين المبلغ ثم ترفعين صورة الإيصال، وبعد التحقق يُفعَّل وصولكِ للبروتوكول.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>كيف تتم الجلسات؟</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>بعد تأكيد الدفع، يتم منحك وصولاً كاملاً للجلسات الصوتية، بالإضافة إلى متابعة شخصية مباشرة من لونا.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="eyebrow">تواصل معنا</span>
+            <h2>نسعد <span class="rose-gradient">بتواصلك معنا</span></h2>
+            <p class="section-desc">القنوات الرسمية للتواصل والاستفسارات حول البروتوكولات والكورسات.</p>
+
+            <div class="contact-cards">
+              <a href="mailto:louna.n.zaher@gmail.com" class="contact-card">
+                <span class="cc-icon">✉️</span>
+                <div>
+                  <small>البريد الإلكتروني</small>
+                  <strong dir="ltr">louna.n.zaher@gmail.com</strong>
+                </div>
+              </a>
+              <a href="https://wa.me/963997780747" target="_blank" rel="noopener" class="contact-card">
+                <span class="cc-icon">📱</span>
+                <div>
+                  <small>الهاتف والواتساب</small>
+                  <strong dir="ltr">+963 997 780 747</strong>
+                </div>
+              </a>
+              <a href="https://www.instagram.com/luna_pharmacist_28?igsh=eDkyc2F3NTkxajF2&utm_source=qr" target="_blank" rel="noopener" class="contact-card">
+                <span class="cc-icon">📷</span>
+                <div>
+                  <small>إنستغرام</small>
+                  <strong dir="ltr">@luna_pharmacist_28</strong>
+                </div>
+              </a>
+              <div class="contact-card">
+                <span class="cc-icon">📍</span>
+                <div>
+                  <small>الموقع</small>
+                  <strong>مصر · سوريا</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <h3>أرسل لنا رسالة</h3>
+            <form id="contactForm" class="clean-form" novalidate>
+              <div class="field">
+                <label for="msgName">الاسم</label>
+                <input type="text" id="msgName" placeholder="الاسم الكامل" required>
+              </div>
+              <div class="field">
+                <label for="msgEmail">البريد الإلكتروني أو الهاتف</label>
+                <input type="text" id="msgEmail" placeholder="example@email.com" required>
+              </div>
+              <div class="field">
+                <label for="msgBody">رسالتك</label>
+                <textarea id="msgBody" rows="4" placeholder="اكتب رسالتك هنا..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">إرسال الرسالة عبر واتساب</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand footer-brand">
+            <span class="brand-mark">ل</span>
+            <strong>لونا</strong>
+          </div>
+          <p class="footer-desc">
+            بروتوكولات علمية من دون أدوية وكورسات صحية بإشراف الصيدلانية لونا.
+          </p>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#body-map">البروتوكول العلاجي</a></li>
+            <li><a href="#principles">المبادئ والحقائق</a></li>
+            <li><a href="#courses">الكورسات</a></li>
+            <li><a href="#about">عن لونا</a></li>
+            <li><a href="#faq">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li dir="ltr">louna.n.zaher@gmail.com</li>
+            <li dir="ltr">+963 997 780 747</li>
+            <li>مصر · سوريا</li>
+          </ul>
+        </div>
+        <div>
+          <h4>معلومات قانونية</h4>
+          <ul>
+            <li><button type="button" class="legal-trigger" data-legal="privacy">سياسة الخصوصية</button></li>
+            <li><button type="button" class="legal-trigger" data-legal="terms">الشروط والأحكام</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 لونا. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="legalModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="legalBackdrop"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="legalClose" aria-label="إغلاق">✕</button>
+      <h3 id="legalTitle"></h3>
+      <div id="legalBody" class="legal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>

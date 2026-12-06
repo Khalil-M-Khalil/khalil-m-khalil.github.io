@@ -55,6 +55,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="css/style.css?v=20261119_typo_v6">
+<style>
+  @media (min-width: 1041px) {
+    .brand { white-space: nowrap; flex-shrink: 0; }
+    .nav-links a { padding: 9px 9px; font-size: 0.83rem; white-space: nowrap; }
+  }
+</style>
 
 <script type="application/ld+json">
 {
@@ -100,6 +106,12 @@
       "@type": "CreativeWork",
       "name": "Stronger Than Us (AI Hybrid Film)",
       "creator": { "@id": "https://khalil-m-khalil.github.io/#person" }
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Luna Pharmacist Interactive Web Redesign",
+      "url": "https://khalil-m-khalil.github.io/projects/luna-pharmacist/",
+      "creator": { "@id": "https://khalil-m-khalil.github.io/#person" }
     }
   ]
 }
@@ -123,7 +135,7 @@
 
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 
-    <div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="#work">Work</a><a href="#motion">Motion</a><a href="#film">Film</a><a href="#photography">Photography</a><a href="#services">Services</a><a href="#process">Process</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="technical.html">AI Solutions &rarr;</a><a class="nav-action" href="#contact">Contact</a></div></div></nav>
+    <div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="#work">Work</a><a href="#web-design">Web &amp; UI</a><a href="#motion">Motion</a><a href="#film">Film</a><a href="#photography">Photography</a><a href="#services">Services</a><a href="#process">Process</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="technical.html">AI Solutions &rarr;</a><a class="nav-action" href="#contact">Contact</a></div></div></nav>
 
 <main>
 
@@ -195,6 +207,111 @@
 
     <div style="margin-top:22px"><a class="btn" href="https://drive.google.com/drive/folders/1rTo1E-fPrPY6pIhvT161_SrQnGuniPov?usp=sharing" target="_blank" rel="noopener">More work on Google Drive <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
 
+  </div></section>
+
+  <!-- WEB DESIGN & INTERACTIVE UI CASE STUDY -->
+  <section class="section" id="web-design"><div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal">Web Architecture &amp; Interactive UI</span>
+      <h2 class="reveal">Interfaces built <span class="serif">to convert.</span></h2>
+      <p class="section-desc reveal">Full-stack frontend redesign transforming static landing pages into high-trust, brand-faithful interactive web experiences with section-by-section transition storytelling.</p>
+    </div>
+
+    <div class="film-card film-card-produced film-card-widescreen reveal" id="luna-pharmacist-case">
+      <div class="film-grid">
+        <!-- Left: Before/After Showcase Video + UI Screens Sheet -->
+        <div class="film-media-col">
+          <div class="film-poster-card film-video-card" data-tilt>
+            <div class="film-rec-bar">
+              <span class="film-rec-dot film-rec-dot-live" aria-hidden="true"></span>
+              <span class="film-rec-label film-rec-label-live">PRODUCED 00:00:24</span>
+              <span class="film-format-tag">16:9 BEFORE / AFTER &bull; WEB REDESIGN</span>
+            </div>
+            <div class="film-video-wrapper">
+              <video controls muted preload="none" playsinline poster="assets/web/luna-poster.webp">
+                <source src="assets/web/luna-before-after.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+          </div>
+
+          <a class="film-book-preview film-matrix-preview" href="assets/web/luna-ui-grid.webp" target="_blank" rel="noopener">
+            <div class="film-book-thumb">
+              <img src="assets/web/luna-ui-grid.webp" alt="Luna Pharmacist Redesigned Desktop UI Screens" loading="lazy">
+            </div>
+            <div class="film-book-meta">
+              <span class="film-book-badge">REDESIGNED UI SCREENS</span>
+              <span class="film-book-stats">Hero &bull; Bento About &bull; Body Map &bull; Timeline</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Right: Case Study Breakdown & Live Preview CTAs -->
+        <div class="film-content-col">
+          <h3 class="film-item-title">Luna Pharmacist <span class="serif">لونا — تصميم وتطوير تجربة تفاعلية متكاملة</span></h3>
+          <div class="film-meta-tags">
+            <span class="film-tag film-tag-completed"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Status: Completed (2026)</span>
+            <span class="film-tag"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg> HTML5 / CSS3 / Vanilla JS (RTL)</span>
+            <span class="film-tag"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> Brand-Faithful UI &amp; Motion Reel</span>
+          </div>
+
+          <blockquote class="film-logline film-logline-gold">
+            <span class="film-logline-tag film-logline-tag-gold"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"/></svg> Case Study Brief</span>
+            <p class="film-logline-text"><span class="film-quote-mark">&ldquo;</span>Re-engineering a static clinical consultation landing page into a multi-section interactive Arabic RTL platform &mdash; preserving 100% of the pharmacist's rose-cream-gold identity, medical protocols, and contact channels while elevating conversion clarity.<span class="film-quote-mark">&rdquo;</span></p>
+          </blockquote>
+
+          <div class="film-pillars-grid">
+            <div class="film-pillar-card">
+              <div class="film-pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              </div>
+              <div class="film-pillar-body">
+                <h4>Editorial Hero &amp; Bento Proof</h4>
+                <p>Built an architectural hero studio frame with floating pill navigation, 3-lens portrait switcher, live consultation glass widget, and split <strong>Bento</strong> stats preserving her exact brand palette.</p>
+              </div>
+            </div>
+
+            <div class="film-pillar-card">
+              <div class="film-pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+              </div>
+              <div class="film-pillar-body">
+                <h4>Interactive Clinical Architecture</h4>
+                <p>Engineered an orbital SVG Body-Signals protocol map, numbered glass principles (01&ndash;03), interactive Myth vs Fact deck, and a glowing vertical milestone timeline leading directly to WhatsApp booking.</p>
+              </div>
+            </div>
+
+            <div class="film-pillar-card">
+              <div class="film-pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+              <div class="film-pillar-body">
+                <h4>Real Before/After Transition Film</h4>
+                <p>Produced a 1080p section-by-section transition showcase comparing live desktop captures across slider wipes, split screens, and calibrated <strong>&minus;14 LUFS</strong> UI sound effects.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="film-actions-panel">
+            <span class="film-actions-heading">Explore Live Website &amp; Case Deliverables:</span>
+            <div class="film-actions-group">
+              <a class="btn btn-primary film-btn-doc" href="projects/luna-pharmacist/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span>Open Live Interactive Site</span>
+              </a>
+              <a class="btn film-btn-doc" href="https://drive.google.com/drive/folders/1sos4ZdvJ0SNhNISEc_90oTNSPJAK33Gs?usp=sharing" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                <span>Open Drive Portfolio Archive</span>
+              </a>
+              <a class="btn film-btn-doc" href="assets/web/luna-ui-grid.webp" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                <span>View Redesigned UI Sheet</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div></section>
 
   <section class="section" id="motion"><div class="container">
