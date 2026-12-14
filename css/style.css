@@ -2811,3 +2811,311 @@ footer {
     grid-column: span 1;
   }
 }
+
+/* ==========================================================================
+   Bilingual Switcher (EN / AR) & Full RTL Support
+   ========================================================================== */
+html.lang-loading body {
+  opacity: 0;
+}
+
+.nav-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  border: 1px solid rgba(214, 168, 63, 0.28);
+  background: rgba(255, 255, 255, 0.04);
+  direction: ltr;
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-family: "Cairo", "Inter", system-ui, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  line-height: 1;
+  padding: 6px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.lang-btn:hover {
+  color: var(--text);
+}
+
+.lang-btn.is-active {
+  background: linear-gradient(135deg, var(--gold-2), var(--gold));
+  color: #060606;
+  font-weight: 800;
+}
+
+@media (max-width: 1180px) and (min-width: 1041px) {
+  .nav-links a {
+    padding: 8px 8px;
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 660px) {
+  .lang-btn {
+    padding: 5px 9px;
+    font-size: 0.72rem;
+  }
+}
+
+html[dir="rtl"] body {
+  font-family: "Cairo", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html[dir="rtl"] .serif {
+  font-family: "Cairo", Georgia, serif;
+  font-style: normal;
+}
+
+html[dir="rtl"] .hero h1,
+html[dir="rtl"] .section h2,
+html[dir="rtl"] .studio-copy h2,
+html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .card-number,
+html[dir="rtl"] .testimonial-proof-tag,
+html[dir="rtl"] .triage-pill,
+html[dir="rtl"] .landing-choice-badge,
+html[dir="rtl"] .film-logline-tag,
+html[dir="rtl"] .assessment-badge,
+html[dir="rtl"] .nabra-label {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+html[dir="rtl"] .hero h1,
+html[dir="rtl"] .landing-hero-copy h1,
+html[dir="rtl"] .tech-hero-copy h1,
+html[dir="rtl"] .section h2,
+html[dir="rtl"] .studio-copy h2 {
+  line-height: 1.24;
+}
+
+html[dir="rtl"] .marquee {
+  direction: ltr;
+}
+
+html[dir="rtl"] .marquee span {
+  font-family: "Cairo", "Inter", sans-serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+html[dir="rtl"] .scroll-progress {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .portrait-card {
+  transform: rotateY(8deg) rotateX(3deg);
+}
+
+html[dir="rtl"] .glass-console {
+  left: 28px;
+  right: -34px;
+}
+
+@media (max-width: 660px) {
+  html[dir="rtl"] .glass-console {
+    left: 0;
+    right: 0;
+  }
+  html[dir="rtl"] .portrait-card {
+    transform: none;
+  }
+}
+
+html[dir="rtl"] .landing-choice-badge {
+  right: auto;
+  left: 14px;
+}
+
+html[dir="rtl"] .card-link {
+  left: auto;
+  right: 24px;
+}
+
+html[dir="rtl"] .case-body .card-link,
+html[dir="rtl"] .stat .card-link,
+html[dir="rtl"] .motion-body .card-link,
+html[dir="rtl"] .certificate-body .card-link,
+html[dir="rtl"] .cert-card-actions .card-link {
+  left: auto;
+  right: auto;
+}
+
+@media (max-width: 660px) {
+  html[dir="rtl"] .research-card .card-link {
+    right: auto;
+  }
+}
+
+html[dir="rtl"] .step .num {
+  right: auto;
+  left: 14px;
+}
+
+html[dir="rtl"] .case-meta li {
+  padding-left: 0;
+  padding-right: 18px;
+}
+
+html[dir="rtl"] .case-meta li::before {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .case-meta li b {
+  margin-right: 0;
+  margin-left: 6px;
+}
+
+html[dir="rtl"] .certificate-card-featured .certificate-preview {
+  border-right: none;
+  border-left: 1px solid rgba(214, 168, 63, 0.15);
+}
+
+@media (max-width: 660px) {
+  html[dir="rtl"] .certificate-card-featured .certificate-preview {
+    border-left: none;
+    border-bottom: 1px solid rgba(214, 168, 63, 0.15);
+  }
+}
+
+html[dir="rtl"] .testimonial-quote {
+  border-left: none;
+  border-right: 2px solid var(--gold);
+  border-radius: var(--radius) 0 0 var(--radius);
+  font-style: normal;
+}
+
+html[dir="rtl"] .testimonial-proof-expand {
+  right: auto;
+  left: 8px;
+}
+
+html[dir="rtl"] .film-item-title .serif {
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+html[dir="rtl"] .film-logline {
+  border-left: none;
+  border-right: 3px solid #e63946;
+  background: linear-gradient(270deg, rgba(230, 57, 70, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+  border-radius: 12px 0 0 12px;
+  box-shadow: inset -1px 0 0 rgba(230, 57, 70, 0.35);
+}
+
+html[dir="rtl"] .film-logline-gold {
+  border-left-color: transparent !important;
+  border-right-color: var(--gold-2) !important;
+  background: linear-gradient(270deg, rgba(214, 168, 63, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%) !important;
+  box-shadow: inset -1px 0 0 rgba(214, 168, 63, 0.35) !important;
+}
+
+html[dir="rtl"] .film-logline-text {
+  font-family: "Cairo", "Lora", serif;
+}
+
+html[dir="rtl"] .assessment-glow {
+  right: auto;
+  left: -100px;
+}
+
+html[dir="rtl"] .triage-close-btn {
+  right: auto;
+  left: 18px;
+}
+
+html[dir="rtl"] .chip-btn {
+  text-align: right;
+}
+
+html[dir="rtl"] .tech-terminal,
+html[dir="rtl"] .nabra-conversion,
+html[dir="rtl"] .email-link,
+html[dir="rtl"] .contact-handle {
+  direction: ltr;
+}
+
+html[dir="rtl"] .tech-terminal {
+  text-align: left;
+}
+
+html[dir="rtl"] .email-link,
+html[dir="rtl"] .contact-handle {
+  display: inline-block;
+  unicode-bidi: isolate;
+}
+
+html[dir="rtl"] .nabra-status {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+html[dir="rtl"] .signal-box.nabra-visual {
+  padding-bottom: 54px;
+}
+
+html[dir="rtl"] .film-rec-dot {
+  margin-right: 0;
+  margin-left: 6px;
+}
+
+html[dir="rtl"] .film-rec-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (min-width: 1181px) {
+  .brand {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .nav-links a {
+    padding: 8px 9px;
+    font-size: 0.83rem;
+    white-space: nowrap;
+  }
+}
+
+html[dir="rtl"] .lightbox-close {
+  right: auto;
+  left: 8px;
+}
+
+html[dir="rtl"] .btn svg.icon-flip-rtl,
+html[dir="rtl"] .card-link svg.icon-flip-rtl {
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .hero-grid > *,
+html[dir="rtl"] .landing-hero-copy,
+html[dir="rtl"] .grid-2 > *,
+html[dir="rtl"] .cards-grid > * {
+  min-width: 0;
+}
+
+@media (max-width: 660px) {
+  html[dir="rtl"] h1 .nowrap {
+    white-space: normal;
+  }
+}

@@ -52,13 +52,25 @@
 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="css/style.css?v=20261119_typo_v6">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<script>
+  try {
+    if (localStorage.getItem('khalil_portfolio_lang_v1') === 'ar') {
+      document.documentElement.lang = 'ar';
+      document.documentElement.dir = 'rtl';
+      document.documentElement.classList.add('lang-loading');
+    }
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="css/style.css?v=20261214_i18n">
 <style>
   @media (min-width: 1041px) {
     .brand { white-space: nowrap; flex-shrink: 0; }
-    .nav-links a { padding: 8px 7px; font-size: 0.79rem; white-space: nowrap; }
+    .nav-links a { padding: 8px 6px; font-size: 0.76rem; white-space: nowrap; }
+  }
+  @media (max-width: 1220px) and (min-width: 1041px) {
+    .nav-inner { padding: 14px 14px; gap: 10px; }
+    .nav-links a { padding: 7px 5px; font-size: 0.72rem; }
   }
 </style>
 
@@ -150,9 +162,23 @@
 
     <a class="brand" href="index.html" aria-label="Khalil Khalil home"><span class="brand-mark">K</span><span>Khalil Khalil</span></a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="#work">Work</a><a href="#web-design">Web &amp; UI</a><a href="#motion">Motion</a><a href="#film">Film</a><a href="#photography">Photography</a><a href="#services">Services</a><a href="#process">Process</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="technical.html">AI Solutions &rarr;</a><a href="https://khalil-m-khalil.github.io/courses/">Courses</a><a class="nav-action" href="#contact">Contact</a></div>
 
-    <div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="#work">Work</a><a href="#web-design">Web &amp; UI</a><a href="#motion">Motion</a><a href="#film">Film</a><a href="#photography">Photography</a><a href="#services">Services</a><a href="#process">Process</a><a href="#numbers">Numbers</a><a href="#about">About</a><a href="technical.html">AI Solutions &rarr;</a><a href="https://khalil-m-khalil.github.io/courses/">Courses</a><a class="nav-action" href="#contact">Contact</a></div></div></nav>
+    <div class="nav-controls">
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+
+        <button type="button" class="lang-btn" data-set-lang="ar" aria-pressed="false">عربي</button>
+
+        <button type="button" class="lang-btn is-active" data-set-lang="en" aria-pressed="true">EN</button>
+
+      </div>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="navLinks" aria-expanded="false"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+
+    </div>
+
+</div></nav>
 
 <main>
 
@@ -1487,7 +1513,9 @@
 
 <footer><div class="container footer-inner"><b>Khalil Mohammad Khalil</b><span><a href="technical.html">AI Solutions &amp; Tools &rarr;</a> &nbsp;·&nbsp; <a href="https://khalil-m-khalil.github.io/courses/">Courses</a> &nbsp;·&nbsp; © 2026</span></div></footer>
 
-<script src="js/main.js?v=20261205a"></script>
+<script src="js/i18n.js?v=20261214_i18n"></script>
+
+<script src="js/main.js?v=20261214_i18n"></script>
 
 </body>
 
