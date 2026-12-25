@@ -182,6 +182,12 @@
     'Explore creative work': 'استكشف الأعمال الإبداعية',
 
     'PATH 02': 'المسار 02',
+    'AI SOLUTIONS & ENGINEERING': 'هندسة وحلول الذكاء الاصطناعي',
+    'AI Systems & Software': 'أنظمة الذكاء الاصطناعي والبرمجيات',
+    'Phase-gated modular AI engineering (USDS), citation-grounded prompt workflows, shipped Windows & web apps, and digital forensics.':
+      'منظومات تطوير مهيكلة بالذكاء الاصطناعي (USDS)، مسارات أوامر موثّقة بالمصادر، برمجيات ويندوز وويب منشورة، والتحقيق الجنائي الرقمي.',
+    'USDS (73 Skills)': 'منظومة USDS (73 مهارة)',
+    'USDS · 73 Modular Skills': 'USDS · 73 مهارة معيارية',
     'AI SOLUTIONS & SOFTWARE': 'حلول الذكاء الاصطناعي والبرمجيات',
     'AI & Software Tools': 'أدوات الذكاء الاصطناعي والبرمجيات',
     'AI-assisted desktop and web tools, citation-grounded prompt workflows, rapid prototyping, and digital forensics.':
@@ -205,6 +211,11 @@
     'Creative Direction': 'الإدارة الإبداعية',
     'Visual Storytelling': 'السرد البصري',
 
+    'Modular AI Engineering & Open-Source Protocols': 'هندسة الذكاء الاصطناعي المعيارية والبروتوكولات المفتوحة',
+    'Repeatable AI systems <span class="serif">grounded in evidence.</span>':
+      'أنظمة ذكاء اصطناعي <span class="serif">مبنية على الأدلة والهيكلة.</span>',
+    'Platform-independent skills ecosystems, phase-gated validation frameworks, and structured LLM workflows built to enforce verification, modularity, and zero-fabrication evidence gates.':
+      'منظومات مهارات مستقلة عن المنصات، أطر تحقق قائمة على المراحل، ومسارات عمل مهيكلة لنماذج اللغة تفرض التحقق والاعتمادية ومنع التلفيق.',
     'Prompt Engineering & Open-Source AI': 'هندسة الأوامر والذكاء الاصطناعي مفتوح المصدر',
     'Repeatable AI protocols <span class="serif">grounded in evidence.</span>':
       'بروتوكولات ذكاء اصطناعي <span class="serif">مبنية على الأدلة.</span>',
@@ -215,6 +226,9 @@
     'Structured prompt constraints requiring step-by-step reasoning, referenced sources, verified salary ranges, and dated market feasibility checks.':
       'قيود أوامر مهيكلة تُلزم النموذج بالتفكير المتسلسل، إرفاق المصادر، الرواتب الموثّقة، وفحص جدوى السوق بتواريخ محدثة.',
     '02 / AGENTIC WORKFLOWS': '02 / مسارات الوكلاء الأذكياء',
+    'USDS Modular Skills Ecosystem': 'منظومة المهارات المعيارية (USDS)',
+    '73 approved phase-gated skills (15 Core + 58 Specialized across 5 domains), 21 templates, and automated CI validation — built in plain Markdown & YAML.':
+      '73 مهارة معتمدة بمراحل وبوابات فحص (15 أساسية + 58 متخصصة عبر 5 مجالات)، 21 قالباً، وفحص آلي عبر CI — مبنية بالكامل بصيغة Markdown و YAML.',
     'Modular skill system': 'نظام مهارات معياري',
     'Reusable XML and Markdown specs built for AI coding assistants, Anthropic Claude workflows, and modern IDEs.':
       'مواصفات قابلة لإعادة الاستخدام بصيغتي XML و Markdown مبنية لمساعدي البرمجة الأذكياء وتطبيقات Claude وبيئات التطوير الحديثة.',
@@ -226,6 +240,15 @@
     'VERIFIED RESEARCH REPOSITORIES': 'مستودعات أبحاث موثّقة',
     'Engineered and archived over 100 comprehensive research roadmaps, feasibility blueprints, and technical syllabi using open-source agentic protocols.':
       'تصميم وأرشفة أكثر من 100 خارطة طريق بحثية شاملة، مخططات جدوى، ومناهج تقنية باستخدام بروتوكولات وكلاء ذكاء اصطناعي مفتوحة المصدر.',
+    'FLAGSHIP OPEN-SOURCE ECOSYSTEM · v1.0.0': 'المنظومة المفتوحة المصدر الرئيسية · v1.0.0',
+    'Universal Structured Development System (USDS)': 'منظومة التطوير المهيكل الشاملة (USDS)',
+    'Platform-independent, phase-gated AI engineering methodology (MIT License): 73 approved skills, 21 canonical templates, Mode 1–4 governance, 14 ADRs, and automated CI validation (1,291 structural checks + 13/13 negative-path defect tests).':
+      'منهجية تطوير بالذكاء الاصطناعي مستقلة عن المنصات وقائمة على المراحل والأدلة برخصة MIT: تضم 73 مهارة معتمدة، و21 قالباً قياسياً، وحوكمة Mode 1–4، و14 قراراً معمارياً (ADR)، وفحص CI آلي (1,291 فحصاً بنيوياً + 13/13 اختبار مسارات سلبية).',
+    'USDS on GitHub': 'USDS على GitHub',
+    'Career Protocol': 'بروتوكول المسار المهني',
+    'App Validation': 'فحص أفكار التطبيقات',
+    '21 Templates': '21 قالباً قياسياً',
+    'Phase-Gated CI': 'فحص CI عبر المراحل',
     'FEATURED OPEN-SOURCE FRAMEWORK': 'إطار عمل مفتوح المصدر مميز',
     'Market-Driven Career Roadmap Protocol': 'بروتوكول خارطة المسار المهني المبني على السوق',
     'An open-source AI skill framework engineered to evaluate technological viability, verify real-world market metrics, and synthesize multi-tier career progression blueprints.':
@@ -433,6 +456,28 @@
     'Localhost Server': 'خادم محلي',
     'Try Sada <span aria-hidden="true">↗</span>': 'جرّب Sada <span aria-hidden="true">↖</span>',
 
+    'Skills Ecosystem & Agent Specs': 'منظومة المهارات ومواصفات الوكلاء',
+    'MIT OPEN SOURCE': 'مفتوح المصدر · MIT',
+    'FLAGSHIP · v1.0.0': 'الإصدار الرئيسي · v1.0.0',
+    '<span class="proto-badge proto-badge-gold">FLAGSHIP · v1.0.0</span> <strong>Universal Structured Development System (USDS)</strong>':
+      '<span class="proto-badge proto-badge-gold">الإصدار الرئيسي · v1.0.0</span> <strong>منظومة التطوير المهيكل الشاملة (USDS)</strong>',
+    'Platform-independent, phase-gated Markdown/YAML AI methodology spanning Mode 1–4 lifecycles and P0–P3 verification gates.':
+      'منهجية ذكاء اصطناعي مستقلة عن المنصات بصيغتي Markdown/YAML تغطي دورات حياة Mode 1–4 وبوابات تحقق P0–P3.',
+    '73 Skills (15 Core + 58 Spec.)': '73 مهارة (15 أساسية + 58 متخصصة)',
+    '1,291 CI Checks PASS': '1,291 فحص CI ناجح',
+    'MODE 1–4 GOVERNANCE': 'حوكمة MODE 1–4',
+    'CI VALIDATED (10/10 · 13/13)': 'فحص CI معتمد (10/10 · 13/13)',
+    '73 MODULAR SKILLS · 21 TEMPLATES': '73 مهارة معيارية · 21 قالباً',
+    'Modular Skills Ecosystem & Open-Source Protocols': 'منظومة المهارات المعيارية والبروتوكولات المفتوحة',
+    'Guiding AI systems with <span class="serif">structured architecture.</span>':
+      'توجيه أنظمة الذكاء الاصطناعي <span class="serif">بهندسة برمجية مهيكلة.</span>',
+    'I architect platform-independent AI engineering systems — led by <strong>USDS</strong> (73 modular Markdown/YAML skills, 21 templates, and CI validation), alongside citation-grounded prompt workflows and schema-checked LLM protocols.':
+      'أبني أنظمة هندسة ذكاء اصطناعي مستقلة عن المنصات — في مقدمتها منظومة <strong>USDS</strong> (73 مهارة معيارية بـ Markdown/YAML، و21 قالباً، وفحص CI آلي)، إلى جانب مسارات الأوامر الموثّقة بالمصادر وبروتوكولات الفحص المهيكلة.',
+    '<dt>Universal Structured Development System (USDS v1.0.0)</dt> <dd>A vendor-neutral, phase-gated AI development operating system built in Markdown & YAML: 15 Core lifecycle skills + 58 Specialized domain skills (Game, Web, App, AI, Business), 21 canonical templates, 14 ADRs, 3 worked example suites, and automated CI validation (10/10 groups / 1,291 checks + 13/13 negative-path defect tests). Static validation verified; live multi-host execution disclosed transparently as unverified.</dd>':
+      '<dt>منظومة التطوير المهيكل الشاملة (USDS v1.0.0)</dt> <dd>نظام تشغيل هندسي مستقل للتطوير بالذكاء الاصطناعي بصيغتي Markdown و YAML: يضم 15 مهارة أساسية لدورة الحياة + 58 مهارة متخصصة (الألعاب، الويب، التطبيقات، الذكاء الاصطناعي، والأعمال)، و21 قالباً مرجعياً، و14 قراراً معمارياً (ADR)، و3 أمثلة مشروع متكاملة، وفحص CI آلي (10/10 مجموعات / 1,291 فحصاً + 13/13 اختبار مسارات سلبية)، مع إفصاح صريح عن محدودية التنفيذ الحي على المنصات.</dd>',
+    '73 Modular Skills': '73 مهارة معيارية',
+    '21 Canonical Templates': '21 قالباً مرجعياً',
+    'Mode 1–4 Governance': 'حوكمة Mode 1–4',
     'Prompt Workflows & Agent Specs': 'مسارات الأوامر ومواصفات الوكلاء',
     'OPEN SOURCE': 'مفتوح المصدر',
     'PROTOCOL 01': 'البروتوكول 01',

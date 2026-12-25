@@ -3119,3 +3119,36 @@ html[dir="rtl"] .cards-grid > * {
     white-space: normal;
   }
 }
+
+/* Flagship USDS Protocol Card & RTL Polish */
+.proto-item-flagship {
+  border-color: rgba(214, 168, 63, 0.36);
+  background: linear-gradient(135deg, rgba(214, 168, 63, 0.08), rgba(112, 87, 255, 0.08));
+}
+.proto-item-flagship:hover {
+  border-color: rgba(214, 168, 63, 0.65);
+}
+.proto-badge-gold {
+  background: rgba(214, 168, 63, 0.22);
+  color: var(--gold-2);
+}
+.protocol-panel .sada-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.protocol-visual {
+  padding-bottom: 56px;
+}
+.protocol-status,
+.proto-badge {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.proto-header {
+  flex-wrap: wrap;
+}
+html[dir="rtl"] .protocol-status {
+  margin-left: 0;
+  margin-right: auto;
+}

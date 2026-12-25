@@ -34,6 +34,8 @@
 - Sada (Local Wi-Fi Motion Sensing): A Python + WebGL tool that detects indoor room motion from fluctuations in Wi-Fi RSSI signal strength between a hotspot and a laptop locally without cloud dependencies.
   - Live Demo: https://khalil-m-khalil.github.io/Sada/
   - GitHub: https://github.com/Khalil-M-Khalil/Sada
+- Universal Structured Development System (USDS v1.0.0, Open Source, MIT): A platform-independent, phase-gated, evidence-driven AI development methodology and modular Skills ecosystem built in Markdown and YAML — 73 approved skills (15 Core + 58 Specialized across Game, Web, App, AI, and Business), 21 canonical templates, Mode 1–4 governance with P0–P3 gates, 14 ADRs, and automated CI validation (10/10 check groups / 1,291 structural checks + 13/13 negative-path defect tests). Static/CI validated with explicit unverified live-host disclosure.
+  - GitHub: https://github.com/Khalil-M-Khalil/universal-structured-development-system
 - Career Learning Roadmap Protocol (Open Source, MIT): Structured prompt engineering workflow enforcing step-by-step verification, cited benchmarks, and uncertainty flagging.
   - GitHub: https://github.com/Khalil-M-Khalil/career-learning-roadmap-protocol
 - App Idea Validation Protocol (Open Source, MIT): A 12-stage prompt validation workflow mining competitor friction points and enforcing explicit go/no-go checkpoints prior to building.
