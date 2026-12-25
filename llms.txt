@@ -54,7 +54,7 @@
 
 ## Official Pages & Verified Links
 - Main Portfolio: https://khalil-m-khalil.github.io/
-- AI Solutions, Forensics & Software: https://khalil-m-khalil.github.io/technical.html
+- AI Systems, Software & Security: https://khalil-m-khalil.github.io/technical.html
 - Creative Direction, Brand Design & AI Film: https://khalil-m-khalil.github.io/design.html
 - Courses & Cybersecurity Academy: https://khalil-m-khalil.github.io/courses/
 - LinkedIn: https://www.linkedin.com/in/khalil-m-khalil09/

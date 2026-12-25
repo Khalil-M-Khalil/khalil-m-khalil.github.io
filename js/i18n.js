@@ -105,6 +105,10 @@
     'Creative': 'الإبداعي',
     'Creative & Cinema': 'الإبداعي والسينما',
     'AI Solutions': 'الحلول التقنية',
+    'AI Systems & Software': 'أنظمة الذكاء الاصطناعي والبرمجيات',
+    'AI & Software →': 'الأنظمة والبرمجيات ←',
+    'AI Systems & Software →': 'أنظمة الذكاء الاصطناعي والبرمجيات ←',
+    'Explore AI Systems': 'استكشف الأنظمة والبرمجيات',
     'AI Solutions →': 'الحلول التقنية ←',
     'AI Solutions & Tools →': 'الحلول التقنية والأدوات ←',
     'AI solutions page →': 'صفحة الحلول التقنية ←',
@@ -270,6 +274,7 @@
        PAGE 2: TECHNICAL.HTML
        ====================================================================== */
     'AI Solutions Builder & Rapid Prototyping': 'مطور حلول ذكاء اصطناعي والنمذجة السريعة',
+    'AI Systems, Software & Security Research': 'أنظمة الذكاء الاصطناعي، البرمجيات والأبحاث الأمنية',
     'AI-assisted software, <br class="desk-br">repeatable workflows, <br class="desk-br"><span class="serif">& shipped utility tools.</span>':
       'برمجيات مدعومة بالذكاء الاصطناعي، <br class="desk-br">مسارات عمل متقنة، <br class="desk-br"><span class="serif">وأدوات عملية منشورة.</span>',
     "I'm <strong>Khalil Mohammad Khalil</strong> (Khalil Khalil). Combining a legal background from Al Hawash Private University (HPU) with Computer Science studies at University of the People (UoPeople; English CEFR B2+ certified), I work as an AI Solutions Builder. I spot everyday user friction, direct AI workflows to ship functional desktop and web tools (Python, .NET, WebGL), build citation-grounded prompt pipelines, and handle digital forensics and account recovery.":
@@ -303,6 +308,7 @@
     'CS // UoPeople (CEFR B2+)': 'علوم حاسوب // UoPeople (CEFR B2+)',
 
     'AI Solutions & Tooling': 'حلول الذكاء الاصطناعي والأدوات',
+    'AI Systems & Engineering': 'أنظمة الذكاء الاصطناعي والهندسة البرمجية',
     'What I build <span class="serif">& solve.</span>': 'ما أبنيه <span class="serif">وأقدّم له حلولاً.</span>',
     'Combining analytical legal rigor with structured AI orchestration to build repeatable agent workflows, ship focused desktop and web tools, automate browser tasks, and support digital forensics and platform account recovery.':
       'دمج الدقة التحليلية القانونية مع توجيه الذكاء الاصطناعي المهيكل لبناء مسارات وكلاء متكررة، نشر أدوات سطح مكتب وويب متخصصة، أتمتة المتصفح، ودعم التحقيق الرقمي واستعادة الحسابات.',
@@ -631,6 +637,8 @@
        ====================================================================== */
     'Creative Director · Brand Systems & Visual Identity': 'مخرج إبداعي · أنظمة الهوية والتصميم البصري',
     'Creative Director • Generative Media & Brand Systems': 'مخرج إبداعي • الوسائط التوليدية وأنظمة الهوية',
+    'Looking for my AI engineering systems, software tools, and security research? Explore AI Systems & Software →':
+      'هل تبحث عن أنظمة الذكاء الاصطناعي، الأدوات البرمجية والأبحاث الأمنية؟ استكشف قسم الأنظمة والبرمجيات ←',
     'Looking for my AI-assisted software tools, prompt workflows, and digital forensics? Explore AI Solutions →':
       'هل تبحث عن أدواتي المدعومة بالذكاء الاصطناعي ومسارات الأوامر والتحقيق الرقمي؟ استكشف الحلول التقنية ←',
     '16:9 BEFORE / AFTER • WEB REDESIGN': 'مقارنة 16:9 (قبل / بعد) • إعادة تصميم ويب',
@@ -956,6 +964,10 @@
     'Visual thinker. <span class="serif">Creative builder.</span>': 'مفكر بصري. <span class="serif">ومنفذ مشاريع إبداعية.</span>',
     "I'm <strong>Khalil Mohammad Khalil</strong> (Khalil Khalil), a brand architect, visual director, and <strong>AI hybrid filmmaker</strong> based in Syria, working with clients across the Arab world and beyond. I work fluently in <strong>English and Arabic</strong>, so the work feels native in both.":
       'أنا <strong>خليل محمد خليل</strong> (خليل خليل)، مصمم أنظمة هوية، مخرج بصري، و<strong>صانع أفلام هجينة بالذكاء الاصطناعي</strong> مقيم في سوريا وأعمل مع عملاء في العالم العربي وخارجه، وأنجز المشاريع بطلاقة باللغتين <strong>العربية والإنجليزية</strong>.',
+    'I am a law graduate from <strong>Al Hawash Private University (HPU)</strong> in Syria, and I am currently studying Computer Science at <strong>University of the People (UoPeople)</strong> (English: <strong>CEFR B2+</strong> certified). I also build AI-assisted software tools, design prompt workflows, and work in digital forensics and bug documentation, which shapes how I plan, structure and deliver every project. That work lives on the <a class="inline-link" href="technical.html">AI Systems & Software page →</a>.':
+      'أحمل إجازة في الحقوق من <strong>جامعة الحواش الخاصة (HPU)</strong> في سوريا، وأدرس حالياً علوم الحاسوب في <strong>جامعة الشعب الأمريكية (UoPeople)</strong> (مع شهادة لغة إنجليزية <strong>CEFR B2+</strong>). كما أطور أدوات برمجية بالذكاء الاصطناعي وأعمل في التحقيق الرقمي، مما ينعكس انضباطاً وهيكلة واضحة على كل عمل إبداعي. يمكنك استعراض هذا الجانب في <a class="inline-link" href="technical.html">صفحة أنظمة الذكاء الاصطناعي والبرمجيات ←</a>.',
+    'Design, brand identity, and motion. A separate technical CV is on the AI Systems & Software page.':
+      'التصميم، بناء الهوية البصرية، والموشن جرافيك. وتوجد سيرة تقنية منفصلة في صفحة أنظمة الذكاء الاصطناعي والبرمجيات.',
     'I am a law graduate from <strong>Al Hawash Private University (HPU)</strong> in Syria, and I am currently studying Computer Science at <strong>University of the People (UoPeople)</strong> (English: <strong>CEFR B2+</strong> certified). I also build AI-assisted software tools, design prompt workflows, and work in digital forensics and bug documentation, which shapes how I plan, structure and deliver every project. That work lives on the <a class="inline-link" href="technical.html">AI solutions page →</a>.':
       'أحمل إجازة في الحقوق من <strong>جامعة الحواش الخاصة (HPU)</strong> في سوريا، وأدرس حالياً علوم الحاسوب في <strong>جامعة الشعب الأمريكية (UoPeople)</strong> (مع شهادة لغة إنجليزية <strong>CEFR B2+</strong>). كما أطور أدوات برمجية بالذكاء الاصطناعي وأعمل في التحقيق الرقمي، مما ينعكس انضباطاً وهيكلة واضحة على كل عمل إبداعي. يمكنك استعراض هذا الجانب في <a class="inline-link" href="technical.html">صفحة الحلول التقنية ←</a>.',
     'Design, brand identity, and motion. A separate technical CV is on the AI solutions page.':
