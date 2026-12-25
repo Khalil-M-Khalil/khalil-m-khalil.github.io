@@ -106,6 +106,32 @@
     'Creative & Cinema': 'الإبداعي والسينما',
     'AI Solutions': 'الحلول التقنية',
     'AI Systems & Software': 'أنظمة الذكاء الاصطناعي والبرمجيات',
+    'Graphic & Brand': 'التصميم الغرافيكي',
+    'Graphic Design & Motion': 'التصميم الغرافيكي والموشن',
+    'Software, AI & Security': 'البرمجيات، AI والأمن',
+    'Software, AI & Security →': 'البرمجيات، AI والأمن ←',
+    'Software & AI →': 'البرمجيات و AI ←',
+    '← Design': '→ التصميم',
+    '← Design & Motion': '→ التصميم والموشن',
+    'Explore Design Work': 'استكشف أعمال التصميم',
+    'Explore Software & Security': 'استكشف البرمجيات والأمن',
+    'GRAPHIC DESIGN · BRANDING · MOTION': 'التصميم الغرافيكي · الهوية · الموشن',
+    'Graphic Design, Branding & Motion': 'التصميم الغرافيكي، الهوية والموشن',
+    'Strategic graphic design, Arabic calligraphy logo systems, visual identities, kinetic motion, UI design, and AI hybrid filmmaking.':
+      'تصميم غرافيكي استراتيجي، شعارات خط عربي، هويات بصرية متكاملة، موشن جرافيك، واجهات استخدام، وصناعة أفلام هجينة بالذكاء الاصطناعي.',
+    'Graphic Design': 'تصميم غرافيكي',
+    'Brand Identity': 'هوية بصرية',
+    'Motion Graphics': 'موشن جرافيك',
+    'SOFTWARE · AI SYSTEMS · CYBERSECURITY': 'البرمجيات · أنظمة AI · الأمن السيبراني',
+    'Shipped Windows & web software (C#/.NET, Python, WebGL), modular AI engineering (USDS), prompt workflows, and digital forensics & security research.':
+      'برمجيات وتطبيقات منشورة لويندوز والويب (C#/.NET, Python, WebGL)، هندسة أنظمة AI معيارية (USDS)، مسارات أوامر، وأبحاث أمن سيبراني وتحقيق رقمي.',
+    'Software Dev': 'تطوير البرمجيات',
+    'Software Development': 'تطوير البرمجيات',
+    'Cybersecurity': 'الأمن السيبراني',
+    'Cybersecurity Research': 'أبحاث الأمن السيبراني',
+    'Graphic & Brand Designer · Software, AI & Security': 'مصمم غرافيك وهويات · برمجيات وذكاء اصطناعي وأمن سيبراني',
+    "I'm <strong>Khalil Mohammad Khalil</strong> (Khalil Khalil), based in Syria and working with founders across the Arab world and internationally. I specialize across two disciplines: <strong>Graphic Design, Branding & Motion</strong> (including AI cinema), and <strong>Software, AI Systems & Cybersecurity</strong> — shipping desktop/web software, modular AI workflows, and digital forensics tools.":
+      'أنا <strong>خليل محمد خليل</strong> (خليل خليل)، مقيم في سوريا وأعمل مع شركات ومؤسسين في العالم العربي ودولياً. أتخصص في مسارين واضحين: <strong>التصميم الغرافيكي، الهوية البصرية والموشن</strong> (مع سينما الذكاء الاصطناعي)، و<strong>البرمجيات، أنظمة الذكاء الاصطناعي والأمن السيبراني</strong> — وتطوير تطبيقات سطح المكتب والويب ومسارات AI وأدوات التحقيق الرقمي.',
     'AI & Software →': 'الأنظمة والبرمجيات ←',
     'AI Systems & Software →': 'أنظمة الذكاء الاصطناعي والبرمجيات ←',
     'Explore AI Systems': 'استكشف الأنظمة والبرمجيات',
@@ -275,6 +301,14 @@
        ====================================================================== */
     'AI Solutions Builder & Rapid Prototyping': 'مطور حلول ذكاء اصطناعي والنمذجة السريعة',
     'AI Systems, Software & Security Research': 'أنظمة الذكاء الاصطناعي، البرمجيات والأبحاث الأمنية',
+    'Software Developer · AI Systems & Cybersecurity Researcher': 'مطور برمجيات · أنظمة الذكاء الاصطناعي والأمن السيبراني',
+    'Shipped software, <br class="desk-br">structured AI systems, <br class="desk-br"><span class="serif">& security research.</span>':
+      'برمجيات منشورة، <br class="desk-br">أنظمة ذكاء اصطناعي مهيكلة، <br class="desk-br"><span class="serif">وأبحاث أمن سيبراني.</span>',
+    "I'm <strong>Khalil Mohammad Khalil</strong> (Khalil Khalil). Combining a legal background from Al Hawash Private University (HPU) with Computer Science studies at University of the People (UoPeople; English CEFR B2+ certified), I develop desktop and web software (C#/.NET on the Microsoft Store, Python, WebGL), architect modular AI systems (USDS), build citation-grounded prompt pipelines, and conduct digital forensics & cybersecurity research.":
+      'أنا <strong>خليل محمد خليل</strong> (خليل خليل). أجمع بين الخلفية القانونية من جامعة الحواش الخاصة (HPU) ودراسة علوم الحاسوب في جامعة الشعب الأمريكية (UoPeople — مع شهادة إنجليزية بمستوى CEFR B2+)، وأطوّر برمجيات سطح مكتب وويب (C#/.NET على متجر مايكروسوفت، Python، WebGL)، وأبني أنظمة ذكاء اصطناعي معيارية (USDS)، ومسارات أوامر موثّقة بالمصادر، وأبحاث تحقيق جنائي رقمي وأمن سيبراني.',
+    'Desktop & Web Software Development': 'تطوير برمجيات سطح المكتب والويب',
+    'Developing focused desktop applications and web suites across Python, C# / .NET (certified and published on the Microsoft Store), WebGL, and SQLite with local-first privacy.':
+      'تطوير تطبيقات سطح مكتب وأنظمة ويب عملية بلغات Python و C# / .NET (معتمدة ومنشورة على متجر مايكروسوفت) و WebGL و SQLite بخصوصية محلية كاملة.',
     'AI-assisted software, <br class="desk-br">repeatable workflows, <br class="desk-br"><span class="serif">& shipped utility tools.</span>':
       'برمجيات مدعومة بالذكاء الاصطناعي، <br class="desk-br">مسارات عمل متقنة، <br class="desk-br"><span class="serif">وأدوات عملية منشورة.</span>',
     "I'm <strong>Khalil Mohammad Khalil</strong> (Khalil Khalil). Combining a legal background from Al Hawash Private University (HPU) with Computer Science studies at University of the People (UoPeople; English CEFR B2+ certified), I work as an AI Solutions Builder. I spot everyday user friction, direct AI workflows to ship functional desktop and web tools (Python, .NET, WebGL), build citation-grounded prompt pipelines, and handle digital forensics and account recovery.":
@@ -636,6 +670,22 @@
        PAGE 3: DESIGN.HTML
        ====================================================================== */
     'Creative Director · Brand Systems & Visual Identity': 'مخرج إبداعي · أنظمة الهوية والتصميم البصري',
+    'Graphic & Brand Designer • Motion & Creative Director': 'مصمم غرافيك وهويات بصرية • مخرج موشن وإبداع بصري',
+    'Graphic design, <br class="desk-br"><span class="serif">branding, motion & AI</span> cinema.':
+      'التصميم الغرافيكي، <br class="desk-br"><span class="serif">الهوية البصرية، الموشن</span> وسينما AI.',
+    'Based in Syria, working with brands and agencies across the Arab world and globally. I work as a Graphic & Brand Designer and Creative Director blending visual identities, Arabic calligraphy logos, social campaigns, and kinetic motion with AI-native cinematography that audiences recognise and remember.':
+      'مقيم في سوريا وأعمل مع علامات تجارية ووكالات في العالم العربي وحول العالم كمصمم غرافيك وهويات بصرية ومخرج إبداعي، أجمع بين الهويات البصرية وشعارات الخط العربي وتصاميم الحملات والموشن جرافيك مع الإخراج السينمائي بالذكاء الاصطناعي.',
+    'Looking for my software development, AI systems (USDS), and cybersecurity research? Explore Software, AI & Security →':
+      'هل تبحث عن تطوير البرمجيات، أنظمة الذكاء الاصطناعي (USDS)، والأبحاث الأمنية؟ استكشف قسم البرمجيات، AI والأمن ←',
+    'Graphic Design & Brand Architecture': 'التصميم الغرافيكي وهندسة الهوية',
+    'Graphic design, social media campaigns, logos, Arabic calligraphy systems, complete brand books, and visual foundations built to make businesses memorable.':
+      'التصميم الغرافيكي، حملات السوشال ميديا، الشعارات، أنظمة الخط العربي، كتب الهوية البصرية، والأسس التصميمية التي ترسّخ حضور العلامات التجارية.',
+    "I'm <strong>Khalil Mohammad Khalil</strong> (Khalil Khalil), a graphic & brand designer, motion director, and <strong>AI hybrid filmmaker</strong> based in Syria, working with clients across the Arab world and beyond. I work fluently in <strong>English and Arabic</strong>, so the work feels native in both.":
+      'أنا <strong>خليل محمد خليل</strong> (خليل خليل)، مصمم غرافيك وهويات بصرية، مخرج موشن، و<strong>صانع أفلام هجينة بالذكاء الاصطناعي</strong> مقيم في سوريا وأعمل مع عملاء في العالم العربي وخارجه بطلاقة باللغتين <strong>العربية والإنجليزية</strong>.',
+    'I am a law graduate from <strong>Al Hawash Private University (HPU)</strong> in Syria, and I am currently studying Computer Science at <strong>University of the People (UoPeople)</strong> (English: <strong>CEFR B2+</strong> certified). I also develop desktop/web software, architect modular AI systems (USDS), and conduct digital forensics & cybersecurity research, which shapes how I plan, structure and deliver every project. That work lives on the <a class="inline-link" href="technical.html">Software, AI & Security page →</a>.':
+      'أحمل إجازة في الحقوق من <strong>جامعة الحواش الخاصة (HPU)</strong> في سوريا، وأدرس حالياً علوم الحاسوب في <strong>جامعة الشعب الأمريكية (UoPeople)</strong> (مع شهادة لغة إنجليزية <strong>CEFR B2+</strong>). كما أطوّر برمجيات سطح مكتب وويب، وأبني أنظمة ذكاء اصطناعي معيارية (USDS)، وأعمل في التحقيق الرقمي والأمن السيبراني، مما ينعكس انضباطاً وهيكلة واضحة على كل عمل إبداعي. يمكنك استعراض هذا الجانب في <a class="inline-link" href="technical.html">صفحة البرمجيات، AI والأمن ←</a>.',
+    'Graphic design, brand identity, and motion. A separate technical CV is on the Software, AI & Security page.':
+      'التصميم الغرافيكي، بناء الهوية البصرية، والموشن جرافيك. وتوجد سيرة تقنية منفصلة في صفحة البرمجيات، AI والأمن.',
     'Creative Director • Generative Media & Brand Systems': 'مخرج إبداعي • الوسائط التوليدية وأنظمة الهوية',
     'Looking for my AI engineering systems, software tools, and security research? Explore AI Systems & Software →':
       'هل تبحث عن أنظمة الذكاء الاصطناعي، الأدوات البرمجية والأبحاث الأمنية؟ استكشف قسم الأنظمة والبرمجيات ←',
@@ -982,16 +1032,16 @@
 
   var PAGE_META = {
     'index': {
-      title_ar: 'خليل خليل — أنظمة الذكاء الاصطناعي والإدارة الإبداعية',
-      desc_ar: 'الموقع الرسمي لخليل خليل: مطور حلول ذكاء اصطناعي ومخرج إبداعي. أدوات ويندوز منشورة، أبحاث أمنية، أنظمة هوية بصرية، وأكاديمية تدريبية متخصصة.'
+      title_ar: 'خليل خليل — مصمم غرافيك وهويات · برمجيات، أنظمة AI وأمن سيبراني',
+      desc_ar: 'الموقع الرسمي لخليل خليل: مصمم غرافيك وهويات بصرية وموشن، ومطور برمجيات وأنظمة ذكاء اصطناعي (USDS) وباحث أمن سيبراني.'
     },
     'technical': {
-      title_ar: 'خليل خليل — حلول الذكاء الاصطناعي، الأدوات والأبحاث التقنية',
-      desc_ar: 'تطبيقات ويندوز منشورة (Phoenix، Nabra، Sada)، مسارات الذكاء الاصطناعي، أبحاث أمنية لدى Meta و TikTok، وتشخيص وحماية الحسابات.'
+      title_ar: 'خليل خليل — مطور برمجيات، أنظمة AI وأمن سيبراني',
+      desc_ar: 'برمجيات ويندوز وويب منشورة (Nabra، Phoenix، Sada)، منظومة المهارات المعيارية USDS، أبحاث أمنية لدى Meta و TikTok، وتحقيق جنائي رقمي.'
     },
     'design': {
-      title_ar: 'خليل خليل — مخرج إبداعي، أنظمة الهوية والسينما بالذكاء الاصطناعي',
-      desc_ar: 'بورتفوليو الإدارة الإبداعية، بناء العلامات التجارية، تصميم الموشن، واجهات الاستخدام، وأفلام الذكاء الاصطناعي القصيرة.'
+      title_ar: 'خليل خليل — مصمم غرافيك وهويات بصرية ومخرج موشن',
+      desc_ar: 'بورتفوليو التصميم الغرافيكي، الهويات البصرية، شعارات الخط العربي، الموشن جرافيك، واجهات الاستخدام، وأفلام الذكاء الاصطناعي.'
     }
   };
 

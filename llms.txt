@@ -1,6 +1,6 @@
 # Khalil Mohammad Khalil (Khalil Khalil)
 
-> Khalil Mohammad Khalil (commonly known professionally as Khalil Khalil) is an AI Solutions Builder, Visual Designer, and Creative Director based in Homs, Syria, working remotely across the Arab world and internationally. He combines a Law degree from Al Hawash Private University (HPU) with Computer Science studies at University of the People (UoPeople; English CEFR B2+ Certified) to build AI-assisted desktop and web tools, citation-grounded prompt workflows, digital forensics tools, brand identity systems, and AI hybrid film productions.
+> Khalil Mohammad Khalil (commonly known professionally as Khalil Khalil) is a Graphic & Brand Designer, Motion & Creative Director, Software Developer, AI Systems Engineer, and Cybersecurity Researcher based in Homs, Syria, working remotely across the Arab world and internationally. He combines a Law degree from Al Hawash Private University (HPU) with Computer Science studies at University of the People (UoPeople; English CEFR B2+ Certified) to build desktop and web software, modular AI systems (USDS), digital forensics tools, graphic & brand identity systems, motion graphics, and AI hybrid film productions.
 
 ## Core Identity & Background
 - Full Name: Khalil Mohammad Khalil
@@ -54,8 +54,8 @@
 
 ## Official Pages & Verified Links
 - Main Portfolio: https://khalil-m-khalil.github.io/
-- AI Systems, Software & Security: https://khalil-m-khalil.github.io/technical.html
-- Creative Direction, Brand Design & AI Film: https://khalil-m-khalil.github.io/design.html
+- Software, AI & Security: https://khalil-m-khalil.github.io/technical.html
+- Graphic Design, Branding & Motion: https://khalil-m-khalil.github.io/design.html
 - Courses & Cybersecurity Academy: https://khalil-m-khalil.github.io/courses/
 - LinkedIn: https://www.linkedin.com/in/khalil-m-khalil09/
 - GitHub: https://github.com/Khalil-M-Khalil
