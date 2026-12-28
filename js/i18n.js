@@ -717,6 +717,20 @@
     'Arabic calligraphic logo and campaign artwork for a Saudi brand, with a deep green and gold palette carried from the logo into the imagery.':
       'شعار بخط عربي وتصاميم حملة إعلانية لعلامة سعودية، باعتماد لوحة ألوان الأخضر العميق والذهبي من الشعار إلى كامل المخرجات البصرية.',
     '<b>Role</b> Visual identity design': '<b>الدور</b> تصميم الهوية البصرية',
+    '<b>Role</b> Sole brand &amp; social designer': '<b>الدور</b> مصمم الهوية والسوشال (عمل فردي)',
+    '<b>Key decision</b> Anchored the whole campaign on one Arabic calligraphic grid and green-and-gold palette so every ad and print asset reads instantly as Almira.': '<b>القرار الأهم</b> توحيد الحملة كاملة على شبكة خط عربي واحدة ولوحة الأخضر والذهبي لتمييز علامة ألميرا فوراً عبر الإعلانات والمطبوعات.',
+    '<b>Role</b> Sole logo &amp; identity designer': '<b>الدور</b> مصمم الشعار والهوية (عمل فردي)',
+    '<b>Key decision</b> Built a single geometric monogram where the question mark resolves into a Z, keeping the mark legible from app icons to stationery.': '<b>القرار الأهم</b> دمج علامة الاستفهام وحرف Z في مونوغرام هندسي واحد واضح من أيقونة التطبيق وحتى المطبوعات الرسمية.',
+    '<b>Role</b> Sole social media designer': '<b>الدور</b> مصمم حملات السوشال (عمل فردي)',
+    '<b>Key decision</b> Used a road-sign metaphor on the brand\'s yellow-and-black palette so viewers grasp the campaign message in under 2 seconds while scrolling.': '<b>القرار الأهم</b> توظيف استعارة لوحة الطريق باللونين الأصفر والأسود لفهم رسالة الإعلان خلال أقل من ثانيتين أثناء التصفح.',
+    '<b>Role:</b> Creator &amp; Sole Developer': '<b>الدور:</b> المؤسس والمطوّر الوحيد',
+    '<b>Key decision:</b> Kept all EXIF/ELA and phishing link checks 100% local so sensitive evidence never leaves the investigator\'s machine.': '<b>القرار الأهم:</b> تنفيذ كل فحوص EXIF/ELA وروابط التصيّد محلياً 100% حتى لا تغادر الأدلة الحساسة جهاز المحقّق.',
+    '<b>Role:</b> Product Designer &amp; Developer (C#/.NET)': '<b>الدور:</b> مصمم المنتج والمطوّر (C#/.NET)',
+    '<b>Key decision:</b> Mapped keys deterministically by position offline instead of calling AI/cloud APIs — instant, private, and Store-certified.': '<b>القرار الأهم:</b> تحويل الأحرف حسب موقع المفتاح محلياً بدون سحابة أو ذكاء اصطناعي — أسرع، أكثر خصوصية، ومعتمد بمتجر مايكروسوفت.',
+    '<b>Role:</b> Sole Researcher &amp; Builder (Python/WebGL)': '<b>الدور:</b> الباحث والمطوّر الوحيد (Python/WebGL)',
+    '<b>Key decision:</b> Added a 15-second baseline calibration and explicit "not reliable" fallback instead of forcing false-positive motion alerts.': '<b>القرار الأهم:</b> إضافة معايرة أولية لمدة 15 ثانية وإظهار «غير موثوق» بدلاً من إطلاق إنذارات حركة كاذبة.',
+    '<b>Role:</b> Systems Architect &amp; Maintainer': '<b>الدور:</b> مهندس الأنظمة والمطوّر الرئيسي',
+    '<b>Key decision:</b> Built USDS in plain Markdown/YAML with 1,291 CI checks and negative-path defect tests so skills stay vendor-neutral and verifiable.': '<b>القرار الأهم:</b> بناء USDS بصيغة Markdown/YAML مع 1,291 فحص CI واختبارات أخطاء سلبية لتبقى المهارات مستقلة وقابلة للتحقق.',
     '<b>Brief</b> Craft a luxurious Arabic calligraphic mark and visual system tailored for the Saudi market.':
       '<b>الملخص</b> ابتكار علامة خطية عربية فاخرة ونظام بصري يلائم السوق السعودي.',
     '<b>Outcome</b> Cohesive green-and-gold identity translated across high-impact campaign artwork.':

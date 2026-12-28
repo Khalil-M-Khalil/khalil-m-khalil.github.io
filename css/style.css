@@ -3581,3 +3581,27 @@ html[dir="rtl"] .hs-result.is-active .hs-arrow {
     font-size: 0.88rem;
   }
 }
+
+/* ===== 5-Second Recruiter Context: Role & Key Decision ===== */
+.role-decision-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(214, 168, 63, 0.28);
+  border-left: 3px solid var(--gold);
+  background: rgba(214, 168, 63, 0.06);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+.role-decision-bar b {
+  color: var(--gold-2);
+  font-weight: 700;
+}
+html[dir="rtl"] .role-decision-bar {
+  border-left: 1px solid rgba(214, 168, 63, 0.28);
+  border-right: 3px solid var(--gold);
+}

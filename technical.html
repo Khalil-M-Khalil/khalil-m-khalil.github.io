@@ -35,7 +35,7 @@
     }
   } catch (e) {}
 </script>
-<link rel="stylesheet" href="css/style.css?v=20261226_roles">
+<link rel="stylesheet" href="css/style.css?v=20261228_roles">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -319,6 +319,7 @@
           <span class="eyebrow reveal">Featured Project &bull; Threat Intelligence &amp; Forensics</span>
           <h2 class="reveal">Phoenix, a local <span class="serif">forensic &amp; threat suite.</span></h2>
           <p class="section-desc reveal">An open-source defensive reconnaissance suite engineered for digital forensics, telecom carrier fraud detection, and deep link uncloaking. Deployed in the Horizon Lab competition to achieve #1 in Syria and #177 globally (93% score). Combines local-first telemetry with zero-cloud verification.</p>
+          <div class="role-decision-bar reveal"><span><b>Role:</b> Creator &amp; Sole Developer</span><span><b>Key decision:</b> Kept all EXIF/ELA and phishing link checks 100% local so sensitive evidence never leaves the investigator's machine.</span></div>
           <div class="tag-wall reveal" style="margin-bottom:18px;">
             <span class="tag">Threat Intelligence</span>
             <span class="tag">Digital Forensics</span>
@@ -348,6 +349,7 @@
           <span class="eyebrow reveal">Windows Desktop Application &bull; Microsoft Store</span>
           <h2 class="reveal">Nabra, fix the <span class="serif">keyboard layout.</span></h2>
           <p class="section-desc reveal">A Windows utility I designed to correct text typed with the wrong Arabic or English keyboard layout. Select the text and use a keyboard shortcut to convert it by key position, without translation or AI. Officially certified and published on the Microsoft Store.</p>
+          <div class="role-decision-bar reveal"><span><b>Role:</b> Product Designer &amp; Developer (C#/.NET)</span><span><b>Key decision:</b> Mapped keys deterministically by position offline instead of calling AI/cloud APIs — instant, private, and Store-certified.</span></div>
           <dl class="story reveal">
             <div><dt>Product idea</dt><dd>A lightweight background app that makes accidental layout switches quick to fix.</dd></div>
             <div><dt>Privacy by design</dt><dd>Conversion happens locally. The app does not need internet access and does not upload or store the text.</dd></div>
@@ -378,6 +380,7 @@
           <span class="eyebrow reveal">Concept &amp; Desktop Application</span>
           <h2 class="reveal">Sada, sense motion from <span class="serif">Wi-Fi signal.</span></h2>
           <p class="section-desc reveal">A Python tool that detects motion from the change in Wi-Fi signal strength between a phone hotspot and a laptop. No extra hardware, no accounts, no cloud. Everything stays on your machine.</p>
+          <div class="role-decision-bar reveal"><span><b>Role:</b> Sole Researcher &amp; Builder (Python/WebGL)</span><span><b>Key decision:</b> Added a 15-second baseline calibration and explicit "not reliable" fallback instead of forcing false-positive motion alerts.</span></div>
           <dl class="story reveal"><div><dt>How it measures</dt><dd>The laptop reads signal strength every ~0.5 s. After a 15-second calibration of the still room, it compares current fluctuation with the calm baseline. Three readings in a row above the threshold means motion.</dd></div><div><dt>Zone estimation</dt><dd>You train three zones (near phone, middle, near laptop). Sada stores a fingerprint of each and classifies new motion by the closest match, then measures its own accuracy and says &#x201c;not reliable&#x201d; when it cannot tell.</dd></div><div><dt>Privacy by design</dt><dd>The server listens on localhost only and rejects requests from other pages. No tracking, no uploads.</dd></div></dl>
           <div class="sada-gallery reveal">
             <figure><img src="assets/sada/calibrating-sm.webp" srcset="assets/sada/calibrating-sm.webp 512w, assets/sada/calibrating.webp 1024w" sizes="(max-width:660px) calc(50vw - 24px), 220px" alt="Sada calibrating – recording room quiet" width="1024" height="576" loading="lazy"><figcaption>Calibrating the quiet room</figcaption></figure>
@@ -444,6 +447,7 @@
           <span class="eyebrow reveal">Modular Skills Ecosystem &amp; Open-Source Protocols</span>
           <h2 class="reveal">Guiding AI systems with <span class="serif">structured architecture.</span></h2>
           <p class="section-desc reveal">I architect platform-independent AI engineering systems — led by <strong>USDS</strong> (73 modular Markdown/YAML skills, 21 templates, and CI validation), alongside citation-grounded prompt workflows and schema-checked LLM protocols.</p>
+          <div class="role-decision-bar reveal"><span><b>Role:</b> Systems Architect &amp; Maintainer</span><span><b>Key decision:</b> Built USDS in plain Markdown/YAML with 1,291 CI checks and negative-path defect tests so skills stay vendor-neutral and verifiable.</span></div>
           <dl class="story reveal">
             <div>
               <dt>Universal Structured Development System (USDS v1.0.0)</dt>
@@ -816,7 +820,7 @@
 
 </main>
 <footer><div class="container footer-inner"><b>Khalil Mohammad Khalil</b><span><a href="design.html">&larr; Design &amp; Motion</a> &nbsp;·&nbsp; <a href="index.html">Home</a> &nbsp;·&nbsp; <a href="https://khalil-m-khalil.github.io/courses/">Courses</a> &nbsp;·&nbsp; © 2026</span></div></footer>
-<script src="js/i18n.js?v=20261226_roles"></script>
+<script src="js/i18n.js?v=20261228_roles"></script>
 <script src="js/main.js?v=20261226_roles"></script>
 </body>
 </html>
